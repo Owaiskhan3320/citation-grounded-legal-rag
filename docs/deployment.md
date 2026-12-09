@@ -1,60 +1,62 @@
-# Vercel Deployment
+# Streamlit Deployment
 
-## Deployment model
+The supported app is `python_rag/guide_app.py`. It loads the checked source
+records, builds a local FAISS index, and uses Groq to select supporting evidence.
+No hosted vector database or JavaScript backend is required.
 
-The public site is served by Vercel. The browser sends a question to the same-origin `POST /api/ask` serverless function. That function retrieves relevant source records, sends only those records to Groq, validates citations in the model response, and returns the answer with its evidence.
+## Deploy
 
-The function does not use Ollama, a local database, or the raw NyayaAnumana files. If Groq is unavailable, incorrectly configured, rate-limited, or returns an uncited response, the API returns a verified retrieval fallback instead of an unsupported generated answer.
+1. Sign in to Streamlit Community Cloud with the account that owns this repository.
+2. Select **Create app**, then choose `Owaiskhan3320/citation-grounded-legal-rag`.
+3. For a new deployment, select `main` and `python_rag/guide_app.py`.
+4. In **Advanced settings**, choose Python 3.12 and add `GROQ_API_KEY` to Secrets.
+   Keep the full key private. Do not put it in GitHub, screenshots or source files.
+5. Deploy and wait for dependencies to install. The first legal question may take
+   longer while MiniLM loads; subsequent questions reuse the cached pipeline.
 
-The API also applies a small per-instance limit of eight requests per minute by forwarded client address. This is basic quota protection, not a global abuse-control system; enable Vercel Firewall or an external shared rate-limit store before presenting the application as a production public service.
+Streamlit discovers the adjacent `python_rag/requirements.txt`. Do not deploy the
+separate `smoke_app.py` as the public guide; it is only a retrieval diagnostic.
+Without a Groq key, the guide labels retrieved excerpts as candidates instead
+of displaying a verified answer.
 
-## Deploy the repository
+## Update the existing demo
 
-1. Sign in to [Vercel](https://vercel.com/) with the GitHub account that owns this repository.
-2. Select **Add New** > **Project** and import `Owaiskhan3320/citation-grounded-legal-rag`.
-3. Leave the framework preset as **Other**. Vercel serves the root `index.html` and automatically recognises `api/ask.js` as a serverless function.
-4. Before deploying, open **Environment Variables** and add the following production variables:
+The existing public URL follows `feat/python-retrieval`. Keep its GitHub
+coordinates unchanged to preserve the URL. After merging a tested change into
+`main`, fast-forward the deployed branch:
 
-   ```text
-   GROQ_API_KEY=<your Groq API key>
-   GROQ_MODEL=openai/gpt-oss-20b
-   ```
+```powershell
+git switch main
+git pull --ff-only origin main
+git push origin main:refs/heads/feat/python-retrieval
+```
 
-5. Deploy the `main` branch. Vercel will provide a `vercel.app` URL.
-6. Open that URL, submit each of the three example questions, and confirm the status says `Groq answer with ... sources`.
+Do not force-push. If the deployed branch has diverged, review the differences
+first. Streamlit rebuilds when its tracked branch or dependencies change.
+Reboot from the app's management menu if a saved secret change is not reflected.
 
-Do not put a real key in `.env.example`, source files, GitHub Actions, screenshots, or a commit. If a key is accidentally exposed, revoke it in Groq immediately and replace the Vercel environment variable.
+## Optional monitoring
 
-## Behaviour without a key
+LangSmith tracing is disabled unless explicitly enabled. Follow
+[monitoring setup](observability.md) for the US endpoint, metadata-only logging,
+free-account limits and the distinction between estimated cost and a bill.
+Keep the existing Groq secret when adding monitoring settings.
 
-The site remains usable without `GROQ_API_KEY`. `/api/ask` returns a source-backed retrieval fallback and the interface tells the visitor that generation is unavailable. This makes local testing possible without sharing a secret.
+## Before publishing
 
-## Pre-deployment checklist
+```powershell
+python -m pip install -r python_rag/requirements.txt -r requirements-dev.txt
+python scripts/validate_corpus.py
+python -m unittest discover -s tests -v
+python -m unittest discover -s python_rag/tests -v
+python -m ruff check python_rag scripts tests --select E9,F63,F7,F82
+python -m py_compile python_rag/guide_app.py
+```
 
-- Run `node scripts/test-search.mjs`.
-- Run `node scripts/test-rag.mjs`.
-- Run `node scripts/test-api.mjs`.
-- Run `node scripts/test-corpus.mjs` and `node scripts/test-issues.mjs`.
-- Run `node scripts/test-evaluation.mjs` and `node scripts/evaluate-retrieval.mjs --check`.
-- Run `node scripts/test-research.mjs` and `node scripts/evaluate-request-scope.mjs --check`.
-- Run `python scripts/validate_corpus.py` after installing `requirements-dev.txt`.
-- Run `python -m unittest discover -s tests -v`.
-- Confirm every generated answer exposes the official source record below it.
-- Confirm unsupported questions return the no-answer message rather than an invented answer.
-- Confirm no raw judgments, review sheets, or `.env` files appear in `git status`.
-- Add the deployed URL and one interface screenshot to the README after deployment.
+Tests mock providers and do not download embedding models. On the hosted app,
+check a supported question, an unsupported question and a follow-up. Confirm
+that source links remain visible and **New chat** clears the current session.
 
-## Current scope limit
-
-This branch has 90 current records from the Consumer Protection Act, E-Commerce Rules,
-CCPA guidelines, commission jurisdiction rules and official NCH/e-Jagriti guidance.
-Six replacement versions are excluded until 1 January 2027. The production site uses
-the version on `main`, not an unmerged branch. Judgment search is not included.
-
-The Week 3 retrieval comparison is offline only. Do not install `requirements-eval.txt`
-or add an embedding API key to Vercel for this PR. The app still uses the existing
-Groq model, with a shared bounded source-lookup wrapper for the API and local
-fallback. Partial/declined requests skip generation and expose coverage limits.
-The historical keyword retriever remains an offline baseline. See the request-scope
-development report before treating the new heuristic refusal behavior as a general
-safety or legal-accuracy guarantee.
+Community Cloud can sleep after inactivity; this is not a 24/7 availability
+guarantee. If the wake screen appears, use its wake button and wait for startup.
+The app is a research guide, not legal advice or a complaint-filing service.

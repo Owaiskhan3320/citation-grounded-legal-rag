@@ -58,8 +58,10 @@ are not a complete forum-selection engine or limits on the compensation demanded
 ## Issue guides
 
 `data/consumer-law/issue-paths.json` lists six guides and three official routes.
-`issues.js` resolves their record IDs through the same date and review filters as
-search. No LLM call is used to construct a guide or an official route.
+These are retained metadata from the earlier issue-guide interface. The corpus
+validator still checks their record references and official routes. The current
+Streamlit guide answers questions through provision lookup and semantic search;
+it does not render the retired web interface.
 
 NCH is described as pre-litigation help, not a court or a guarantee of redress.
 The e-Jagriti links lead to the official filing service and manuals. The app does
@@ -84,7 +86,6 @@ editorial suggestions and must not be presented as official filing requirements.
 python -m pip install -r requirements-dev.txt
 python scripts/validate_corpus.py
 python -m unittest discover -s tests -v
-npm test
 ```
 
 The validator checks schema fields, official hosts, calendar dates, duplicate
@@ -97,9 +98,9 @@ HTML snapshots preserve noncontiguous extracts as separate fragments. A single
 quotation must fit inside one fragment, so joining unrelated paragraphs cannot
 quietly turn them into one apparent quotation.
 
-The API and browser fallback share `data/statutes.js`, a small adapter around the
-same JSON. It adds the legacy search fields without changing ranking. The API also
-returns record versions, dates, provisions, and passage-level source links.
+The Python retrieval loader reads the same JSON and filters checked versions by
+their effective dates. Source cards retain passage-level links and page numbers.
+The retired JavaScript adapter is available in Git history, not the active app.
 
 The November 2026 migration changes the evidence from paraphrases to official
 quotations. Earlier answer-evaluation reports describe the older corpus; they are
