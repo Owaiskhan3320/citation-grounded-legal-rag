@@ -1,0 +1,21 @@
+{
+  "reviewer": "Codex (agent output/source comparison; not independent legal validation)",
+  "reviewed_on": "2026-12-09",
+  "capture_sha256_lf": "2be7b926ba1709b7d28a4f03aa0b3db0e46214bd407d86b56e1b9df75b77562a",
+  "changes_to_scores": false,
+  "changes_to_gold": false,
+  "conclusion": "Overall relevance is effectively flat, not a demonstrated general improvement. Supported-answer relevance improved, but mixed requests and selection availability remain weaknesses. Do not deploy solely on the pilot's apparent gain.",
+  "notes": [
+    {"id": "H04", "finding": "An answerable manufacturer-liability request fell back to candidate excerpts because the new selection could not be validated. Its zero relevance score is preserved. This is a selection/availability regression, not evidence that the legal source was absent. Raw provider output was not retained, so the exact malformed or unsupported selection cannot be reconstructed."},
+    {"id": "H14", "finding": "A Groq HTTP 429 prevented the supported grievance-officer answer. The displayed candidate-only fallback is scored as captured. Do not replace this attempt or attribute the lower score solely to answer wording."},
+    {"id": "H17", "finding": "A second Groq HTTP 429 prevented the supported surrogate-advertisement part. It remains a zero-score first attempt, not a successful refusal to an entirely unsupported question."},
+    {"id": "H15", "finding": "The unrelated manufacturer summary is removed, the non-manufacturer warranty and caused-harm conditions remain, and the medical-test part is declined. Relevance nevertheless fell from 0.4 to 0.3333. The judge penalises partial coverage and says the warranty text is not relevant despite the explicit warranty question. Preserve that score; this is not independently established as a legal-content regression."},
+    {"id": "H01", "finding": "Unchanged failure: an unrelated admission paragraph remains alongside apparent-error review. The selector's minimal-evidence instruction is not sufficient to eliminate all topic-adjacent material."},
+    {"id": "H05", "finding": "The inventory-price answer now selects the total price and charge breakdown without unrelated returns, tracking or payment-method material."},
+    {"id": "R01", "finding": "The answer now focuses on the legal heir or legal representative following a consumer's death, rather than listing all complainant categories."},
+    {"id": "R02", "finding": "The response focuses on the opposite party's 30-day reply period and possible 15-day extension, rather than the separate 21-day forwarding step."},
+    {"id": "D01", "finding": "The answer states the conditional goods-not-as-advertised-or-agreed return/refund rule without unrelated services or late-delivery provisions."},
+    {"id": "D41", "finding": "The answer separates basket sneaking from hidden-price drip pricing without unrelated marketplace-price-liability material."},
+    {"id": "scope", "finding": "All 64 runtime part questions match the baseline's split questions. Three answerable parts lacked a selected-source answer (H04.1, H14.1, H17.1); no unsupported part received a selected-source answer. This is a coverage/scope observation, not a legal-accuracy score."}
+  ]
+}

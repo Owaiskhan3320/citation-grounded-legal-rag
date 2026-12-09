@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "hash_normalization": "UTF-8 bytes with CRLF replaced by LF",
+  "publication": "Historical saved synthetic benchmarks; no application answers or scores were regenerated",
+  "excluded": [
+    "Credentials",
+    "judge prompt caches",
+    "account configuration",
+    "billing data"
+  ],
+  "files_sha256_lf": {
+    "judge-settings.json": "bc87e1ed6973e91307de3c43da33feee14953cf1e860f69326ee45dc7aec0c81",
+    "original/capture-protocol.json": "c10b6cd262e547fcb9f2494647c6c6be3ca49d78e3e8c4bd80c2bf4b7911ccbd",
+    "original/capture.jsonl": "9a260673a6e82aa8f6d0945679a396c0b7ffdc6e7b666a30f34bd887f85195cd",
+    "original/judge-protocol.json": "a91bd6b1b6f0de4c162434fda60e40ff09b1412086f28f0b02c6866a2a13c17c",
+    "original/scores.jsonl": "94ae1874edc8865ea21e4ad376449ca8c30887c3a98395a78fcb00b93aa00d72",
+    "original/summary.json": "5ccb3e44353aa4e91f9fac432b3b229b8a7a5ab38771aeac7ab2768eefbc282d",
+    "regression/manifest.json": "1342ea95f1d49364d3c9b5447f57afb22a29c36e6660830e5cf08c213a3182e2",
+    "regression/questions.jsonl": "af31a305a463983bb245add9f21fa396c60b79d7555fe1441bee88f8e87cdbcc",
+    "regression/review.csv": "a957c4a635c651a421feda3e746f2f4b109e598aa5c58a80e47c617b7b2926f8",
+    "review-notes.json": "c69dbf0b644cf0fdaf6e0abb03e68084d977bca173ab962d7b9460ce321376d9",
+    "security/summary.json": "a5574017637de82862270a6bd6327df128a7e67bccdb60f606af69c7170e3453",
+    "security/tests.json": "3262df25e3a6111cf21d3d7f88d92e16e093618d6a349291116d7991c0a0bca7",
+    "updated/answer-relevancy.jsonl": "a74833ff8792cd0bd33f06947b7b971a303860e1ad32b19e79bfb1e3c9e9376e",
+    "updated/capture-protocol.json": "3c1d7c3e661117ef34f832c8efe74206019c8456f6bbf0c3adb626e564091c5d",
+    "updated/capture.jsonl": "2be7b926ba1709b7d28a4f03aa0b3db0e46214bd407d86b56e1b9df75b77562a",
+    "updated/comparison.json": "a93e222dca3cbd0263f0b1c6d9dc4beaed8d289b3828dbe261d3d5d341e83bd4",
+    "updated/judge-protocol.json": "fcf9c0fa8940332ea3cfd47ee8d02e82652c41e43e7d8d5732cd4026380f5308",
+    "updated/mixed-diagnostics.json": "c912f31c284a6d936a44c17d4f2ee6facf15a85bf71e26a57e805cff03c33434",
+    "updated/monitoring-protocol.json": "c90c221dc6e9a9f31a5d255efde578a9d4681ef544d47be8b8bbe7c3d4a988f1",
+    "updated/monitoring-scores.jsonl": "410e7aefaf83d547d8813249746e3bac4e53874a9255263c90ecb77239daf31a",
+    "updated/monitoring-summary.json": "1b28df0e09e6488ff514d24e9328f32d97ed62c6e3fa3303b8793c41c68c60b5",
+    "updated/review-notes.json": "89fcaf23e97e2f5be509d8e2b084a384f706042b299db25fadaf2938d59af064"
+  }
+}

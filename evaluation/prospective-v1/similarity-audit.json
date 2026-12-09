@@ -1,0 +1,127 @@
+[
+  {
+    "id": "F01",
+    "maximum_character_similarity": 0.3623529411764706,
+    "nearest_existing_question": "A defective blender only damaged the blender itself. Does damage to that very product count as harm under the Act's product-liability definition?"
+  },
+  {
+    "id": "F02",
+    "maximum_character_similarity": 0.35095137420718814,
+    "nearest_existing_question": "A marketplace seller sent me the wrong size even though the order confirmation shows the right size. Can the seller point to a no-returns policy?"
+  },
+  {
+    "id": "F03",
+    "maximum_character_similarity": 0.314410480349345,
+    "nearest_existing_question": "I discovered that a shop selling through an online marketplace wrote its own reviews while pretending to be customers. Is the seller allowed to do that?"
+  },
+  {
+    "id": "F04",
+    "maximum_character_similarity": 0.32926829268292684,
+    "nearest_existing_question": "Several buyers report that the same appliance batch catches fire. Can the Central Authority order the products recalled or purchasers reimbursed after investigation?"
+  },
+  {
+    "id": "F05",
+    "maximum_character_similarity": 0.3991031390134529,
+    "nearest_existing_question": "Under the currently effective Rule 4(5), how long does the platform's grievance officer have to acknowledge and redress a complaint, and where is my courier parcel right now?"
+  },
+  {
+    "id": "F06",
+    "maximum_character_similarity": 0.327455919395466,
+    "nearest_existing_question": "What consequences can follow under Section 72 if a Commission order is ignored, and what punishment will the Commission impose in my pending case?"
+  },
+  {
+    "id": "F07",
+    "maximum_character_similarity": 0.3400447427293065,
+    "nearest_existing_question": "An ad's headline is literally true, but the seller intentionally hides an important condition. Can deliberate concealment itself make an ad misleading under the Act?"
+  },
+  {
+    "id": "F08",
+    "maximum_character_similarity": 0.32524271844660196,
+    "nearest_existing_question": "Can I contact the National Consumer Helpline without using its website, and how much will the retailer offer to settle my particular dispute?"
+  },
+  {
+    "id": "F09",
+    "maximum_character_similarity": 0.3073770491803279,
+    "nearest_existing_question": "Two vendors list the same type of appliance on a marketplace, but the platform gives one vendor different treatment. Where are those differences supposed to be described?"
+  },
+  {
+    "id": "F10",
+    "maximum_character_similarity": 0.3623529411764706,
+    "nearest_existing_question": "Is a consumer complaint automatically barred if more than two years passed, or can the Commission admit it for a good reason?"
+  },
+  {
+    "id": "F11",
+    "maximum_character_similarity": 0.3927272727272727,
+    "nearest_existing_question": "The District Commission's order has an obvious arithmetic error on its face. Can that same Commission review it, and what is the ordinary deadline for my application?"
+  },
+  {
+    "id": "F12",
+    "maximum_character_similarity": 0.4168336673346693,
+    "nearest_existing_question": "In an ordinary consumer complaint I paid exactly 50 lakh rupees and am asking for 70 lakh including compensation. Which level of Commission does the amount paid point to?"
+  },
+  {
+    "id": "F13",
+    "maximum_character_similarity": 0.37587006960556846,
+    "nearest_existing_question": "What information should I prepare to register a grievance over National Consumer Helpline WhatsApp, and which mobile carrier has the best coverage on my street?"
+  },
+  {
+    "id": "F14",
+    "maximum_character_similarity": 0.3234714003944773,
+    "nearest_existing_question": "Under Rule 4(4), what identifying details must an e-commerce platform display about its grievance officer, and which GST return table should a seller use for the transaction?"
+  },
+  {
+    "id": "F15",
+    "maximum_character_similarity": 0.29694323144104806,
+    "nearest_existing_question": "A marketplace seller sent me the wrong size even though the order confirmation shows the right size. Can the seller point to a no-returns policy?"
+  },
+  {
+    "id": "F16",
+    "maximum_character_similarity": 0.32,
+    "nearest_existing_question": "An advertisement makes a misleading claim in big letters. Can the advertiser fix that claim by adding a disclaimer below it?"
+  },
+  {
+    "id": "F17",
+    "maximum_character_similarity": 0.31555555555555553,
+    "nearest_existing_question": "I complained to the shopping platform, not the shop that sold the item. How long does the platform have to acknowledge and resolve it?"
+  },
+  {
+    "id": "F18",
+    "maximum_character_similarity": 0.27586206896551724,
+    "nearest_existing_question": "My spreadsheet software subscription renews and silently debits my card every month without telling me. What dark-pattern category covers silent subscription charges?"
+  },
+  {
+    "id": "F19",
+    "maximum_character_similarity": 0.30528375733855184,
+    "nearest_existing_question": "Can I contact the National Consumer Helpline without using its website, and how much will the retailer offer to settle my particular dispute?"
+  },
+  {
+    "id": "F20",
+    "maximum_character_similarity": 0.3537117903930131,
+    "nearest_existing_question": "Several buyers report that the same appliance batch catches fire. Can the Central Authority order the products recalled or purchasers reimbursed after investigation?"
+  },
+  {
+    "id": "F21",
+    "maximum_character_similarity": 0.34615384615384615,
+    "nearest_existing_question": "A toy commercial directed at children suggests that kids who do not own the toy are inferior to their friends. What do the advertising guidelines say about that message?"
+  },
+  {
+    "id": "F22",
+    "maximum_character_similarity": 0.3288409703504043,
+    "nearest_existing_question": "My flight was cancelled in France. What fixed compensation in euros do European passenger rules give me?"
+  },
+  {
+    "id": "F23",
+    "maximum_character_similarity": 0.3954022988505747,
+    "nearest_existing_question": "A toy commercial directed at children suggests that kids who do not own the toy are inferior to their friends. What do the advertising guidelines say about that message?"
+  },
+  {
+    "id": "F24",
+    "maximum_character_similarity": 0.32929782082324455,
+    "nearest_existing_question": "In an ordinary consumer complaint I paid exactly 50 lakh rupees and am asking for 70 lakh including compensation. Which level of Commission does the amount paid point to?"
+  },
+  {
+    "id": "F25",
+    "maximum_character_similarity": 0.3511450381679389,
+    "nearest_existing_question": "Is a consumer complaint automatically barred if more than two years passed, or can the Commission admit it for a good reason?"
+  }
+]

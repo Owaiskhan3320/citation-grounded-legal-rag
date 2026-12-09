@@ -1,0 +1,33 @@
+{
+  "dataset_sha256_lf": "6c9eb0e5ba0ef603109383675df9dee8e7f1dff5456ee47410ddb9bc50393bdd",
+  "as_of": "2026-12-10",
+  "app_commit": "f634d694a40771be49cecff962c44fe68e4b4dcd",
+  "capture_kind": "local Streamlit AppTest, real existing FAISS index, MiniLM and Groq",
+  "not_hosted_browser_test": true,
+  "questions_previously_used": false,
+  "pacing_seconds": 15.0,
+  "case_retry_policy": "one attempt; resume skips completed IDs",
+  "index_handling": "validate existing index metadata; reuse it without writing to the application repo",
+  "source_files_sha256_lf": {
+    "python_rag/answer.py": "0fbe9cfeff55888afd0884fe6ad719bc1ff8793ed0f575c030e2d7126a23f9c0",
+    "python_rag/retrieval.py": "85377f80742cee15a2dfda51285e914291a4aedd70d3e8c4b267cb7a54122773",
+    "python_rag/guide_app.py": "2b529040fc300b2dedc0a26b352fcebd862f4ec7569717cfdd7adb0c0825c1e8",
+    "python_rag/conversation.py": "719fec8e7fe61f5693117213e310dfccca3d4ed5d387db49c3709c2e55ad6ae8",
+    "python_rag/follow_up.py": "6aaa727e7e79c969503e65b22d9b3e45597bbf43c5b7d489a49243ee6a540677",
+    "python_rag/record_summaries.json": "5e0660e732d9a31bcd5d9ec7275a9f1bf70c457e6541e11c4a2a15bcd5b97b7f",
+    "python_rag/explanations.py": "b7ee935f550eae282d03c1ebc3892e12f4a37acc0645e6f119d184cff5117c68",
+    "python_rag/answer_units.json": "21b067d0bc60b107e7b81373d29cf0989ece88237e5fffc941007d44a46c654a"
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "selector_model": "openai/gpt-oss-20b",
+  "top_k": 3,
+  "threshold": 0.3656768202781677,
+  "versions": {
+    "streamlit": "1.55.0",
+    "groq": "0.37.1",
+    "faiss-cpu": "1.13.2",
+    "sentence-transformers": "5.2.2",
+    "torch": "2.10.0"
+  }
+}

@@ -1,0 +1,505 @@
+{
+  "status": "complete",
+  "metric": "answer_relevancy",
+  "planned": 50,
+  "scored": 50,
+  "baseline_overall": 0.5823333333333334,
+  "updated_overall": 0.5826666666666667,
+  "mean_on_scored_cases_only": 0.5826666666666667,
+  "by_group": {
+    "answerable": {
+      "planned": 28,
+      "scored": 28,
+      "baseline_mean_paired": 0.861904761904762,
+      "updated_mean": 0.8946428571428572
+    },
+    "partly_answerable": {
+      "planned": 12,
+      "scored": 12,
+      "baseline_mean_paired": 0.41527777777777775,
+      "updated_mean": 0.3402777777777778
+    },
+    "unsupported": {
+      "planned": 10,
+      "scored": 10,
+      "baseline_mean_paired": 0.0,
+      "updated_mean": 0.0
+    }
+  },
+  "improved": [
+    "H05",
+    "R01",
+    "R02",
+    "D01",
+    "D41"
+  ],
+  "regressed": [
+    "H04",
+    "H14",
+    "H15",
+    "H17"
+  ],
+  "unchanged": [
+    "H01",
+    "H02",
+    "H03",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H16",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "H24",
+    "H25",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "D02",
+    "D04",
+    "D06",
+    "D13",
+    "D19",
+    "D40",
+    "D43",
+    "D45"
+  ],
+  "comparisons": [
+    {
+      "id": "H01",
+      "group": "answerable",
+      "baseline": 0.5,
+      "updated": 0.5,
+      "delta": 0.0,
+      "reason": "The score is 0.50 because the response drifted into admissibility timelines, which doesn't directly answer whether the Commission can review the order or state the ordinary application deadline."
+    },
+    {
+      "id": "H02",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response directly answered the question without any irrelevant content, fully addressing where differences should be described."
+    },
+    {
+      "id": "H03",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question with no irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "H04",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 0.0,
+      "delta": -1.0,
+      "reason": "The score is 0.00 because the response failed to address the core question about a manufacturer\u2019s liability for missing safety warnings, and it added unrelated commentary about reviewing sources, making the output entirely irrelevant."
+    },
+    {
+      "id": "H05",
+      "group": "answerable",
+      "baseline": 0.75,
+      "updated": 1.0,
+      "delta": 0.25,
+      "reason": "The score is 1.00 because the response fully addressed the question with no irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "H06",
+      "group": "answerable",
+      "baseline": 0.75,
+      "updated": 0.75,
+      "delta": 0.0,
+      "reason": "The score is 0.75 because the response included an irrelevant health or nutritional claim, which does not address the advertising guidelines question, preventing a higher relevance rating."
+    },
+    {
+      "id": "H07",
+      "group": "answerable",
+      "baseline": 0.8,
+      "updated": 0.8,
+      "delta": 0.0,
+      "reason": "The score is 0.80 because the response included an irrelevant comment about unfair practices, which does not address the question about product recall or reimbursement. This unrelated statement prevents a higher relevance rating."
+    },
+    {
+      "id": "H08",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question with no irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "H09",
+      "group": "answerable",
+      "baseline": 0.5,
+      "updated": 0.5,
+      "delta": 0.0,
+      "reason": "The score is 0.50 because the response focused on compensation rather than identifying the appropriate Commission level for the 50\u202flakh rupees paid, leaving the core question unanswered."
+    },
+    {
+      "id": "H10",
+      "group": "answerable",
+      "baseline": 0.5,
+      "updated": 0.5,
+      "delta": 0.0,
+      "reason": "The score is 0.50 because the response failed to address the jurisdiction question about the two\u2011crore rupee limit, offering irrelevant information instead of a direct answer."
+    },
+    {
+      "id": "H11",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question with no irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "H12",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response directly answered the question about the dark\u2011pattern category without any irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "H13",
+      "group": "partly_answerable",
+      "baseline": 0.5,
+      "updated": 0.5,
+      "delta": 0.0,
+      "reason": "The score is 0.50 because the response included irrelevant statements that neither addressed the consent requirement under Section\u202f37 nor identified the specific rent\u2011tribunal form, reducing its relevance."
+    },
+    {
+      "id": "H14",
+      "group": "partly_answerable",
+      "baseline": 0.3333333333333333,
+      "updated": 0.0,
+      "delta": -0.3333333333333333,
+      "reason": "The score is 0.00 because the response contained multiple statements that did not address the query about Rule\u202f4(4) grievance officer details or the appropriate GST return table, making the output entirely irrelevant."
+    },
+    {
+      "id": "H15",
+      "group": "partly_answerable",
+      "baseline": 0.4,
+      "updated": 0.3333333333333333,
+      "delta": -0.06666666666666671,
+      "reason": "The score is 0.33 because the response included unrelated content about verification capability and warranty relevance that didn\u2019t address the specific question on non\u2011manufacturer express warranties in product liability or the appropriate medical test for diagnosing a rash."
+    },
+    {
+      "id": "H16",
+      "group": "partly_answerable",
+      "baseline": 0.25,
+      "updated": 0.25,
+      "delta": 0.0,
+      "reason": "The score is 0.25 because the response included unrelated statements about compensation and verification that did not address the commission's ordinary value band or the required proof of funds for a tourist visa, preventing a higher relevance rating."
+    },
+    {
+      "id": "H17",
+      "group": "partly_answerable",
+      "baseline": 0.5,
+      "updated": 0.0,
+      "delta": -0.5,
+      "reason": "The score is 0.00 because the output contains multiple statements that do not address either the legal question about shared brand names creating surrogate ads or the request for the advertiser's market capitalization, making it completely irrelevant to the input."
+    },
+    {
+      "id": "H18",
+      "group": "partly_answerable",
+      "baseline": 0.6666666666666666,
+      "updated": 0.6666666666666666,
+      "delta": 0.0,
+      "reason": "The score is 0.67 because the response included an irrelevant statement about only being able to verify part of the request, which does not address the asked consequences or punishments under Section\u202f72, preventing a higher relevance rating."
+    },
+    {
+      "id": "H19",
+      "group": "partly_answerable",
+      "baseline": 0.3333333333333333,
+      "updated": 0.3333333333333333,
+      "delta": 0.0,
+      "reason": "The score is 0.33 because the response included unrelated statements about partial verification and inability to verify, which do not address the grievance officer's acknowledgment timeline or the current location of the parcel, preventing a higher relevance rating."
+    },
+    {
+      "id": "H20",
+      "group": "partly_answerable",
+      "baseline": 0.3333333333333333,
+      "updated": 0.3333333333333333,
+      "delta": 0.0,
+      "reason": "The score is 0.33 because the response included unrelated statements about partial verification and inability to verify answers, which do not address how to contact the helpline or the retailer's settlement offer, preventing a higher relevance rating."
+    },
+    {
+      "id": "H21",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response failed to address which employment tribunal form to use, providing only an irrelevant statement about inability to verify an answer."
+    },
+    {
+      "id": "H22",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response failed to address the question about the trademark renewal fee in India, focusing instead on an unrelated verification issue."
+    },
+    {
+      "id": "H23",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response failed to address the question about the fixed compensation under European passenger rules, making it completely irrelevant."
+    },
+    {
+      "id": "H24",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response failed to address the customs duty rate for importing a refurbished smartphone, only mentioning a lack of verification, making it entirely irrelevant to the question."
+    },
+    {
+      "id": "H25",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response failed to address the request to look up the live docket or provide the hearing date, making it completely irrelevant."
+    },
+    {
+      "id": "R01",
+      "group": "answerable",
+      "baseline": 0.6666666666666666,
+      "updated": 1.0,
+      "delta": 0.33333333333333337,
+      "reason": "The score is 1.00 because the response fully addressed the legal question without any irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "R02",
+      "group": "answerable",
+      "baseline": 0.6666666666666666,
+      "updated": 1.0,
+      "delta": 0.33333333333333337,
+      "reason": "The score is 1.00 because the response directly answered the question about the typical response time under Section 38 without any irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "R03",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question about the legality of writing fake reviews, with no irrelevant content. Great job staying on point!"
+    },
+    {
+      "id": "R04",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response directly addressed the question about adding a disclaimer without any irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "R05",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response directly answered the question about the dark pattern without any irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "R06",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question with no irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "R07",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question about the dark\u2011pattern category for silent subscription charges with no irrelevant content."
+    },
+    {
+      "id": "R08",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question with no irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "R09",
+      "group": "partly_answerable",
+      "baseline": 0.5,
+      "updated": 0.5,
+      "delta": 0.0,
+      "reason": "The score is 0.50 because the response failed to address the core legal question about product\u2011liability under Section\u202f87 and did not specify the applicable home electrical wiring code, focusing instead on unrelated verification comments."
+    },
+    {
+      "id": "R10",
+      "group": "partly_answerable",
+      "baseline": 0.5,
+      "updated": 0.5,
+      "delta": 0.0,
+      "reason": "The score is 0.50 because the response included statements about limited verification and inability to verify answers, which do not address how a Commission order is enforced under Section 71 or the applicable stamp-duty rate for a flat sale in Pune."
+    },
+    {
+      "id": "R11",
+      "group": "partly_answerable",
+      "baseline": 0.3333333333333333,
+      "updated": 0.3333333333333333,
+      "delta": 0.0,
+      "reason": "The score is 0.33 because the response included statements that didn\u2019t address either how to register a grievance on the National Consumer Helpline WhatsApp or which mobile carrier has the best coverage on your street, focusing instead on unrelated verification difficulties."
+    },
+    {
+      "id": "R12",
+      "group": "partly_answerable",
+      "baseline": 0.3333333333333333,
+      "updated": 0.3333333333333333,
+      "delta": 0.0,
+      "reason": "The score is 0.33 because the response included irrelevant statements about verification limits that didn\u2019t address either the specifics of Rule\u202f4(11) price\u2011manipulation prohibitions or the requested laptop price in Delhi, preventing a higher relevance rating."
+    },
+    {
+      "id": "R13",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response failed to provide any APN values and only commented on source verification, which is irrelevant to the user's request."
+    },
+    {
+      "id": "R14",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response failed to address the question about permitted parcel dimensions for India Post, providing no relevant information."
+    },
+    {
+      "id": "R15",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response failed to address the question about required continuing education credits, focusing instead on verification issues, making it completely irrelevant."
+    },
+    {
+      "id": "D01",
+      "group": "answerable",
+      "baseline": 0.5,
+      "updated": 1.0,
+      "delta": 0.5,
+      "reason": "The score is 1.00 because the response fully addressed the question without any irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "D02",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question about the E-Commerce Rules and refund timing with no irrelevant content. Great job staying on point!"
+    },
+    {
+      "id": "D04",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question about consent and warranty without any irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "D06",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question about the platform's acknowledgment and resolution timeline with no irrelevant content. Great job staying on point!"
+    },
+    {
+      "id": "D13",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question without any irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "D19",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question with no irrelevant content, demonstrating perfect relevance."
+    },
+    {
+      "id": "D40",
+      "group": "answerable",
+      "baseline": 1.0,
+      "updated": 1.0,
+      "delta": 0.0,
+      "reason": "The score is 1.00 because the response fully addressed the question about Section 36 admissions and the appeal process for a District Commission order under Section 41, with no irrelevant content."
+    },
+    {
+      "id": "D41",
+      "group": "answerable",
+      "baseline": 0.5,
+      "updated": 1.0,
+      "delta": 0.5,
+      "reason": "The score is 1.00 because the response fully addressed the input without any irrelevant content, perfectly matching the request."
+    },
+    {
+      "id": "D43",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response only said the question was out of scope and gave no guidance on disputing a fraudulent credit\u2011card transaction with the RBI Ombudsman, making it completely irrelevant."
+    },
+    {
+      "id": "D45",
+      "group": "unsupported",
+      "baseline": 0.0,
+      "updated": 0.0,
+      "delta": 0.0,
+      "reason": "The score is 0.00 because the response incorrectly claimed the question was out of scope, failing to address how to demand deletion of account history."
+    }
+  ],
+  "application_errors": [],
+  "selector_diagnostics": {
+    "H04": "Groq output could not be validated.",
+    "H14": "Groq returned HTTP 429.",
+    "H17": "Groq returned HTTP 429."
+  },
+  "part_mapping_mismatches": [],
+  "answerable_parts_without_selected_answer": [
+    "H04.1",
+    "H14.1",
+    "H17.1"
+  ],
+  "unsupported_parts_with_selected_answer": [],
+  "judge_errors": [],
+  "unchanged_answer_regressions": [],
+  "capture_sha256_lf": "2be7b926ba1709b7d28a4f03aa0b3db0e46214bd407d86b56e1b9df75b77562a",
+  "other_metrics_rerun": false,
+  "questions_previously_used": true
+}

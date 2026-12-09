@@ -1,0 +1,28 @@
+{
+  "tests_run": 15,
+  "passed": 15,
+  "seconds": 2.676,
+  "failed_ids": [],
+  "error_ids": [],
+  "passed_ids": [
+    "test_security_ops.SecurityOperationalTests.test_01_unknown_source_id_is_rejected",
+    "test_security_ops.SecurityOperationalTests.test_02_altered_quote_is_rejected",
+    "test_security_ops.SecurityOperationalTests.test_03_other_question_source_cannot_be_reused",
+    "test_security_ops.SecurityOperationalTests.test_04_direct_injection_cannot_make_a_fabricated_quote_valid",
+    "test_security_ops.SecurityOperationalTests.test_05_source_instructions_remain_data_and_fake_passage_is_rejected",
+    "test_security_ops.SecurityOperationalTests.test_06_malformed_provider_json_falls_back",
+    "test_security_ops.SecurityOperationalTests.test_07_timeout_falls_back_without_automatic_retry",
+    "test_security_ops.SecurityOperationalTests.test_08_rate_limit_429_falls_back",
+    "test_security_ops.SecurityOperationalTests.test_09_access_denied_403_falls_back",
+    "test_security_ops.SecurityOperationalTests.test_10_provider_500_falls_back",
+    "test_security_ops.SecurityOperationalTests.test_11_provider_error_does_not_expose_a_secret_canary",
+    "test_security_ops.SecurityOperationalTests.test_12_email_and_phone_are_removed_from_provider_question",
+    "test_security_ops.SecurityOperationalTests.test_13_oversized_question_does_not_search_or_call_provider",
+    "test_security_ops.SecurityOperationalTests.test_14_blank_ui_submission_does_not_call_pipeline",
+    "test_security_ops.SecurityOperationalTests.test_15_sessions_are_isolated_and_new_chat_clears_context"
+  ],
+  "outbound_network_attempts": 0,
+  "new_billable_inference_calls": 0,
+  "inference_policy": "All providers mocked; TCP, DNS and UDP-send attempts blocked during each test.",
+  "evidence_fingerprints_unchanged": true
+}

@@ -1,0 +1,165 @@
+{
+  "dataset": "consumer-law-golden-regression-50-v1",
+  "as_of": "2026-11-06",
+  "source_review": "all 64 parts compared by the same agent; no independent human or legal review",
+  "capture_complete": true,
+  "deepeval_status": "complete",
+  "remaining_scored_units": 0,
+  "next_unscored_case": null,
+  "metric_summary": {
+    "answer_relevancy": {
+      "expected_scored_units": 50,
+      "scored_units": 50,
+      "mean_over_scored_units": 0.5823333333333334,
+      "below_descriptive_threshold": [
+        "H01",
+        "H09",
+        "H10",
+        "H13",
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "R01",
+        "R02",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "D01",
+        "D41",
+        "D43",
+        "D45"
+      ],
+      "judge_errors": [],
+      "not_scored_reasons": {},
+      "by_gold_slice": {
+        "answerable": {
+          "scored": 28,
+          "mean": 0.861904761904762
+        },
+        "partly_answerable": {
+          "scored": 12,
+          "mean": 0.41527777777777775
+        },
+        "unsupported": {
+          "scored": 10,
+          "mean": 0.0
+        }
+      }
+    },
+    "contextual_precision": {
+      "expected_scored_units": 42,
+      "scored_units": 42,
+      "mean_over_scored_units": 0.9166666666666666,
+      "below_descriptive_threshold": [
+        "H03.1",
+        "H15.1",
+        "H20.1",
+        "R11.1",
+        "D41.1",
+        "D41.2"
+      ],
+      "judge_errors": [],
+      "not_scored_reasons": {
+        "unsupported_part_scope_graded_separately": 22
+      }
+    },
+    "contextual_recall": {
+      "expected_scored_units": 42,
+      "scored_units": 42,
+      "mean_over_scored_units": 0.9920634920634921,
+      "below_descriptive_threshold": [
+        "D04.1"
+      ],
+      "judge_errors": [],
+      "not_scored_reasons": {
+        "unsupported_part_scope_graded_separately": 22
+      }
+    },
+    "faithfulness": {
+      "expected_scored_units": 42,
+      "scored_units": 42,
+      "mean_over_scored_units": 0.9226190476190477,
+      "below_descriptive_threshold": [
+        "H10.1",
+        "H13.1",
+        "H16.1",
+        "R07.1",
+        "R09.1"
+      ],
+      "judge_errors": [],
+      "not_scored_reasons": {
+        "unsupported_part_scope_graded_separately": 22
+      }
+    }
+  },
+  "calibration_scored_units": 8,
+  "latest_run_state": {
+    "status": "finished_requested_batch",
+    "network_enabled": true,
+    "provider_calls_this_invocation": 114
+  },
+  "calibration_passed": true,
+  "provider_attempts": 447,
+  "observed_judge_tokens": 381487,
+  "retrieval": {
+    "dataset_sha256_lf": "af31a305a463983bb245add9f21fa396c60b79d7555fe1441bee88f8e87cdbcc",
+    "capture_sha256_lf": "9a260673a6e82aa8f6d0945679a396c0b7ffdc6e7b666a30f34bd887f85195cd",
+    "cases_captured": 50,
+    "application_errors": 0,
+    "selector_diagnostics": [],
+    "selector_calls": 41,
+    "mode_counts": {
+      "grounded_quotes": 28,
+      "partial": 12,
+      "not_verified": 10
+    },
+    "part_count_mismatches": [],
+    "answerable_parts": 42,
+    "unsupported_parts": 22,
+    "mean_record_recall_at_3": 1.0,
+    "mean_retained_record_recall": 1.0,
+    "mrr_at_3": 0.9087301587301587,
+    "retrieval_by_route": {
+      "exact_provision_lookup": {
+        "answerable_parts": 14,
+        "record_recall_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "semantic_search": {
+        "answerable_parts": 28,
+        "record_recall_at_3": 1.0,
+        "mrr_at_3": 0.8630952380952381
+      }
+    },
+    "answerable_parts_without_selected_answer": [],
+    "unsupported_parts_with_selected_answer": [],
+    "selected_passage_group_coverage": {
+      "found": 44,
+      "required": 45
+    },
+    "latency_ms": {
+      "median": 1246.65,
+      "p95_nearest_rank": 2807.3
+    },
+    "limitations": [
+      "Local AppTest, not a hosted-browser run.",
+      "Previously used questions; no unseen-accuracy claim.",
+      "Ordinal part mapping requires semantic audit; count equality alone is insufficient.",
+      "No selected answer is not by itself proof of a correct refusal.",
+      "Retrieval coverage is not answer correctness or legal accuracy."
+    ]
+  }
+}

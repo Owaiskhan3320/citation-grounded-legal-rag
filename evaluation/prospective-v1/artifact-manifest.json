@@ -1,0 +1,12 @@
+{
+  "files_sha256_lf": {
+    "capture.jsonl": "18e4090ad96929cda6a7a680934ca2bf6a585e2708c78ecafdf1e63801956ff2",
+    "cases.json": "c120b123180d13dccccd1344669be371d040e977a7fdd2d4773a9ead90f5eaf6",
+    "golden.jsonl": "6c9eb0e5ba0ef603109383675df9dee8e7f1dff5456ee47410ddb9bc50393bdd",
+    "manifest.json": "8e5b1df7da322883a8dc61f7f254a39a99a540013b490be98fe82c2ce2fe19c8",
+    "protocol.json": "c6502ef254e489c7b6f50b80d6c9c7faca542ddfa38d32e3343bc3b0a0c93b50",
+    "review.json": "db0f88b62e4a31a13a09a17dc5cc0b189856d6abfcfaa002e7680bb243373e5c",
+    "similarity-audit.json": "fbd9b1f494cc087fdbcf3f514d829ce83c776f3e9591b8006ee21c861b712798",
+    "summary.json": "0792c197ee5662d251e8cbcc5f11c5c82f2e4013e9eb34f23e0d7ea0e6c91a52"
+  }
+}
