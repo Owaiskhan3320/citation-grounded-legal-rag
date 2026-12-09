@@ -8,4 +8,5 @@ transformers==5.1.0
 huggingface-hub==1.4.1
 streamlit==1.55.0
 groq==0.37.1
+langsmith==0.6.9
 tzdata

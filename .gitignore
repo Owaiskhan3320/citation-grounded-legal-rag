@@ -8,5 +8,6 @@ __pycache__/
 test-filter-*/
 .env
 .env.local
+.streamlit/secrets.toml
 tmp/
 

@@ -82,6 +82,14 @@ shows a source summary for supported parts and says which parts could not be
 verified. The splitter is heuristic, and a valid passage ID does not prove
 relevance. Email and phone/long-digit redaction is not anonymization.
 
+The same selector call now chooses explanation IDs as well as passage IDs.
+`answer_units.json` splits seven broad record summaries into smaller, versioned
+choices. Other records keep their existing summary. The app resolves the selected
+text locally and requires every linked supporting passage; provider-written
+answer prose is not accepted. This validates the selection's provenance, not
+whether it is relevant or complete. Mixed requests still keep unsupported parts
+separate rather than filling them with related law.
+
 Run `python -m python_rag.evaluate_answers` to reproduce the offline run.
 The [recorded results](../evaluation/results/python-week3-offline.json)
 cover the frozen synthetic set. Python found all labeled evidence in 12/13
@@ -144,3 +152,10 @@ the dataset and rubric hashes and each active passage reference. The trace
 records ranked, retained and selected evidence separately; it does not grade
 the user-visible text. The optional `--groq` mode needs a locally configured
 API key and exercises the actual selector, not the public Streamlit UI.
+
+### Optional monitoring
+
+The guide has opt-in, metadata-only LangSmith tracing for stage timings,
+provider token counts and failure/fallback rates. Questions, answers and chat
+history are not uploaded. Offline quality scores are kept separate from live
+operational traces. See [monitoring setup and limits](../docs/observability.md).

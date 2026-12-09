@@ -1,0 +1,39 @@
+{
+  "complaint-procedure@2020-07-20": [
+    {"text": "After admitting a complaint about goods, the District Commission sends it to the other party within 21 days of admission.", "passages": [1]},
+    {"text": "For an admitted complaint about goods, the opposite party normally has 30 days to respond, with up to 15 extra days if the Commission grants an extension.", "passages": [1]},
+    {"text": "If an alleged defect in goods requires laboratory analysis, the Commission can arrange testing and must allow the parties to be heard on the report and objections.", "passages": [1]}
+  ],
+  "complainant-definition@2020-07-20": [
+    {"text": "If a consumer dies, their legal heir or legal representative can qualify as a complainant.", "passages": [1]},
+    {"text": "For a minor consumer, a parent or legal guardian can qualify as a complainant.", "passages": [1]},
+    {"text": "A consumer, a registered consumer association, government, the Central Authority or consumers with the same interest can qualify as a complainant.", "passages": [1]}
+  ],
+  "marketplace-seller-returns@2020-07-23": [
+    {"text": "If goods do not match the characteristics or features advertised or agreed to, the marketplace seller must not refuse to take them back or refund the consideration paid.", "passages": [1]},
+    {"text": "A marketplace seller must not refuse a return or refund of paid consideration for goods that are defective, deficient or spurious.", "passages": [1]},
+    {"text": "A marketplace seller must not refuse a return or refund for delivery after the stated schedule. This late-delivery rule does not apply if force majeure caused the delay.", "passages": [1]},
+    {"text": "For purchased services that are deficient or not as advertised or agreed, the marketplace seller must not refuse to withdraw or discontinue the services or refund the consideration paid.", "passages": [1]}
+  ],
+  "inventory-platform-information@2020-07-23": [
+    {"text": "An online retailer selling its own inventory must show the total price as one figure and break out all compulsory and optional charges, including applicable taxes and delivery charges.", "passages": [1]},
+    {"text": "An inventory retailer must prominently display accurate return, refund, exchange, warranty, delivery and return-shipping information.", "passages": [1]},
+    {"text": "An inventory retailer must display payment methods, their security, recurring-payment cancellation procedures, fees, charge-back options if any, and payment-provider contact information.", "passages": [1]},
+    {"text": "An inventory retailer must give each complaint a ticket number that lets the consumer track its status.", "passages": [1]}
+  ],
+  "product-seller-liability@2020-07-20": [
+    {"text": "A seller that did not manufacture the product can be liable if it made its own express warranty independent of the manufacturer's, and the product's failure to meet that warranty caused harm.", "passages": [1]},
+    {"text": "Section 86 also lists other grounds for seller liability, including substantial control, harmful modifications, specified difficulties proceeding against the manufacturer, and failures of reasonable care or warnings that caused harm. Selling the product alone does not establish liability.", "passages": [1]}
+  ],
+  "dark-pattern-basket-sneaking@2023-11-30": [
+    {"text": "Basket sneaking is adding an extra product, service, payment or donation at checkout without the user's consent, increasing the amount payable beyond what the user selected.", "passages": [1]},
+    {"text": "Free samples, complimentary services and necessary fees disclosed at the time of purchase are not treated as basket sneaking.", "passages": [2]}
+  ],
+  "dark-pattern-drip-pricing@2023-11-30": [
+    {"text": "Drip pricing includes hiding price elements upfront or revealing them surreptitiously later in the purchase process.", "passages": [1]},
+    {"text": "Drip pricing includes charging more than the price disclosed at checkout after the purchase is confirmed.", "passages": [1]},
+    {"text": "Drip pricing includes advertising something as free without disclosing that continued use requires an in-app purchase.", "passages": [1]},
+    {"text": "Drip pricing includes preventing use of an already paid service unless the user buys something additional.", "passages": [1]},
+    {"text": "A marketplace is not liable for price fluctuations to the extent they result from third-party sellers' price changes or factors beyond its control.", "passages": [1]}
+  ]
+}

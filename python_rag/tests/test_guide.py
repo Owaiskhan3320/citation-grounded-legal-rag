@@ -20,7 +20,7 @@ class GuideTests(unittest.TestCase):
         self.search = self.enterContext(patch("python_rag.answer.search", return_value=[(record, 0.5)]))
         self.enterContext(patch("python_rag.retrieval.load_model", return_value=object()))
         self.enterContext(patch("python_rag.retrieval.build_index", return_value=(object(), records)))
-        self.enterContext(patch.dict("os.environ", {"GROQ_API_KEY": "test-only"}))
+        self.enterContext(patch.dict("os.environ", {"GROQ_API_KEY": "test-only", "CONSUMER_LAW_TRACE_ENABLED": "false"}))
         self.provider = self.enterContext(patch("python_rag.answer.groq_select", new=Mock()))
         self.app = AppTest.from_file(str(ROOT / "python_rag/guide_app.py"), default_timeout=20).run()
 
@@ -116,6 +116,19 @@ class GuideTests(unittest.TestCase):
         self.assertEqual(self.app.chat_message[0].text[0].value, question)
         self.assertEqual(self.app.chat_message[-2].text[0].value, "How do I contact RBI?")
         self.assertFalse(self.app.chat_message[-1].subheader)
+
+    def test_first_question_displays_only_selected_explanation_units(self):
+        record = next(r for r in self.records if r["id"] == "marketplace-seller-returns")
+        self.search.return_value = [(record, 0.7)]
+        self.provider.return_value = {"Q1": {
+            "quotes": [{"source": "S1", "text": record["passages"][0]["text"]}],
+            "explanations": [{"source": "S1", "id": "E1"}],
+        }}
+        self.ask("The seller sent goods that do not match my order. What is the return rule?")
+        body = self.app.chat_message[-1].markdown[0].value
+        self.assertIn("advertised or agreed to", body)
+        self.assertNotIn("services", body)
+        self.assertNotIn("force majeure", body)
 
     def test_mixed_requests_show_supported_answer_and_name_the_unresolved_part(self):
         for suffix, limit in (
