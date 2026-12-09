@@ -1,6 +1,17 @@
 # Evaluation
 
-This folder records evaluation runs for the deployed application. The aim is to make quality claims inspectable rather than relying on a few favourable examples.
+This folder records current and historical evaluation runs. Results belong to
+the application version named in each report, not automatically to today's app.
+
+The active application is Python-only. JavaScript evaluators and their embedding
+export helpers were retired with the earlier web app; the complete pre-cleanup
+code is available at commit `125ac2a`. Frozen questions, locks, rankings and result
+files remain unchanged. Their source-file fingerprints describe historical
+inputs, not files that must still exist in the active checkout.
+
+`python -m python_rag.evaluate` compares current retrieval with those saved
+keyword/BM25 rankings. It verifies the frozen result artifact and retained corpus
+and question fingerprints; it does not rerun the retired JavaScript system.
 
 ## Consumer Law Guide: live and offline
 
@@ -9,10 +20,10 @@ This folder records evaluation runs for the deployed application. The aim is to 
 
 ## Current corpus: offline retrieval
 
-The [request-scope follow-up](request-scope-development.md) records the new API and
-browser behavior. It is a development run on known questions, not an unseen test.
-The historical keyword experiments below still run their original code and do
-not measure the new live wrapper. The follow-up records both improved known
+The [request-scope follow-up](request-scope-development.md) records the earlier API
+and browser behavior. It is a development run on known questions, not an unseen
+test of the current Python guide. The historical keyword experiments below do
+not measure today's deployed app. The follow-up records both improved known
 rejections and the cost of declining some partly supported requests.
 
 The [public-question check](public-questions-2026-11-02.md) uses 20 externally posted

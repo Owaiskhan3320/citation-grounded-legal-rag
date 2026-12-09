@@ -1,4 +1,4 @@
-# Python retrieval prototype
+# Consumer Law Guide: Python Components
 
 This CLI searches the existing verified corpus. It does not generate answers
 or decide whether the highest-scoring result supports a claim.
@@ -32,10 +32,10 @@ held-out result. The CLI deliberately does not decide when to abstain.
 ## Hosting smoke test
 
 Run `python -m streamlit run python_rag/smoke_app.py` locally, or deploy that
-entrypoint from the feature branch on Streamlit Community Cloud with Python
+entrypoint on Streamlit Community Cloud with Python
 3.12. The adjacent requirements file installs CPU PyTorch. No Groq secret is
 needed. Verify that the page reports the FAISS row count and shows ranked
-results. Check logs if startup fails. This is separate from the Vercel demo.
+results. Check logs if startup fails. The public guide uses `guide_app.py` instead.
 
 ## Held-out evaluation
 
@@ -52,8 +52,9 @@ the similarity threshold or tune retrieval.
 
 After building the index, run `python -m python_rag.evaluate` from the
 repository root. This reuses the frozen JS keyword and BM25 rankings after
-checking their input fingerprints. It does not install a second BM25
-implementation or overwrite prior runs.
+checking the saved result artifact and retained input fingerprints. The retired
+JavaScript code is preserved in Git history, not required in this checkout.
+The comparison does not rerun BM25 or overwrite prior results.
 
 | Method at k=3 | Any evidence (/40) | All evidence (/40) | False declines (/40) | Outside declines (/10) |
 | --- | ---: | ---: | ---: | ---: |

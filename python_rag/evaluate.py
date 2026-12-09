@@ -6,8 +6,28 @@ import json
 from python_rag.retrieval import MODEL, REVISION, ROOT, load_index, load_model, search
 
 
+BASELINE_FILE = "evaluation/results/consumer-50-2026-11-02.json"
+BASELINE_SHA256 = "d882f2060b5f3fb2246bb0486d14ee4c57caf7c8161dd05b5763c60f3836a62c"
+RETIRED_SOURCES = {"data/statutes.js", "search.js", "rag.js"}
+
+
 def digest(path):
     return sha256(path.read_bytes()).hexdigest()
+
+
+def load_baseline(root=ROOT):
+    raw = (root / BASELINE_FILE).read_bytes()
+    if sha256(raw.replace(b"\r\n", b"\n")).hexdigest() != BASELINE_SHA256:
+        raise ValueError("Frozen baseline result changed")
+    baseline = json.loads(raw)
+    for path, expected in baseline["fingerprints"].items():
+        # Retired source fingerprints remain provenance in the hash-pinned report.
+        if path in RETIRED_SOURCES:
+            continue
+        content = (root / path).read_bytes()
+        if expected not in {sha256(content).hexdigest(), sha256(content.replace(b"\r\n", b"\n")).hexdigest()}:
+            raise ValueError(f"Frozen baseline input changed: {path}")
+    return baseline
 
 
 def metrics(questions, rankings):
@@ -41,11 +61,7 @@ def tune_threshold(questions, ranked, scores):
 
 def main():
     benchmark = json.loads((ROOT / "evaluation/consumer-50.json").read_text(encoding="utf-8"))
-    baseline = json.loads((ROOT / "evaluation/results/consumer-50-2026-11-02.json").read_text(encoding="utf-8"))
-    for path, expected in baseline["fingerprints"].items():
-        raw = (ROOT / path).read_bytes()
-        if expected not in {sha256(raw).hexdigest(), sha256(raw.replace(b"\r\n", b"\n")).hexdigest()}:
-            raise ValueError(f"Frozen baseline input changed: {path}")
+    baseline = load_baseline()
 
     questions = benchmark["questions"]
     index, records = load_index()

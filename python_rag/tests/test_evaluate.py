@@ -1,9 +1,45 @@
+from pathlib import Path
+import shutil
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from python_rag.evaluate import metrics, tune_threshold
+from python_rag.evaluate import BASELINE_FILE, load_baseline, metrics, tune_threshold
 from python_rag.evaluate_answers import load_benchmark, score_parts, summarize, trace_case
-from python_rag.retrieval import corpus_snapshot
+from python_rag.retrieval import ROOT, corpus_snapshot
+
+
+class BaselineTests(unittest.TestCase):
+    def setUp(self):
+        folder = self.enterContext(TemporaryDirectory())
+        self.root = Path(folder)
+        for relative in (BASELINE_FILE, "evaluation/consumer-50.json",
+                         "data/consumer-law/v1/records.json", "data/consumer-law/v1/sources.json"):
+            target = self.root / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(ROOT / relative, target)
+
+    def test_archived_rankings_do_not_require_retired_javascript(self):
+        baseline = load_baseline(self.root)
+        self.assertIn("bm25", baseline["runs"])
+        self.assertFalse((self.root / "search.js").exists())
+
+    def test_modified_baseline_result_is_rejected(self):
+        path = self.root / BASELINE_FILE
+        path.write_bytes(path.read_bytes() + b" ")
+        with self.assertRaisesRegex(ValueError, "baseline result changed"):
+            load_baseline(self.root)
+
+    def test_modified_retained_input_is_rejected(self):
+        path = self.root / "data/consumer-law/v1/records.json"
+        path.write_bytes(path.read_bytes() + b" ")
+        with self.assertRaisesRegex(ValueError, "baseline input changed"):
+            load_baseline(self.root)
+
+    def test_windows_line_endings_preserve_baseline_verification(self):
+        for path in self.root.rglob("*.json"):
+            path.write_bytes(path.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n"))
+        self.assertIn("keyword", load_baseline(self.root)["runs"])
 
 
 class EvaluationTests(unittest.TestCase):

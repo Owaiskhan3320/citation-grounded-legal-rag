@@ -45,4 +45,19 @@ python -m streamlit run python_rag/guide_app.py
 
 Set `GROQ_API_KEY` in your local environment to enable passage selection. Without it, the app can still display candidate excerpts. The first search may download the embedding model.
 
+## Tests
+
+```bash
+python -m pip install -r requirements-dev.txt
+python scripts/validate_corpus.py
+python -m unittest discover -s tests -v
+python -m unittest discover -s python_rag/tests -v
+python -m ruff check python_rag scripts tests --select E9,F63,F7,F82
+```
+
+Provider calls are mocked in the tests; embedding model downloads are not needed.
+See [deployment](docs/deployment.md) and [optional monitoring](docs/observability.md)
+for the hosted setup. The active app is Python-only. Earlier web-prototype code
+remains in Git history, with its recorded evaluations kept for reference.
+
 **For research and education only. Not legal advice.**

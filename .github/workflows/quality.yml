@@ -12,6 +12,10 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    env:
+      CONSUMER_LAW_TRACE_ENABLED: "false"
+      LANGSMITH_TRACING: "false"
+      HF_HUB_OFFLINE: "1"
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -20,44 +24,25 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            python_rag/requirements.txt
+            requirements-dev.txt
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-
-      - name: Install validation and tracing test dependencies
-        run: python -m pip install -r requirements-dev.txt langsmith==0.6.9
+      - name: Install application and test dependencies
+        run: python -m pip install -r python_rag/requirements.txt -r requirements-dev.txt
 
       - name: Validate legal source records
         run: python scripts/validate_corpus.py
 
-      - name: Test optional tracing boundaries (no API calls or models)
-        run: python -m unittest discover -s python_rag/tests -p test_observability.py -v
+      - name: Test application (mocked providers, no model downloads)
+        run: python -m unittest discover -s python_rag/tests -v
 
       - name: Test data checks and case curation pipeline
         run: python -m unittest discover -s tests -v
 
-      - name: Test statute retrieval and RAG contracts
-        run: |
-          node scripts/test-search.mjs
-          node scripts/test-rag.mjs
-          node scripts/test-api.mjs
-          node scripts/test-corpus.mjs
-          node scripts/test-issues.mjs
-          node scripts/test-research.mjs
-          node --check app.js
-          node --check research.js
+      - name: Check Python errors
+        run: python -m ruff check python_rag scripts tests --select E9,F63,F7,F82
 
-      - name: Check frozen retrieval evaluation (no models or API calls)
-        run: |
-          node scripts/test-evaluation.mjs
-          node scripts/evaluate-retrieval.mjs --check
-
-      - name: Check public-question evaluation (no models or API calls)
-        run: |
-          node scripts/test-public-evaluation.mjs
-          node scripts/evaluate-public-questions.mjs --check
-
-      - name: Check request-scope development run
-        run: node scripts/evaluate-request-scope.mjs --check
+      - name: Compile the Streamlit entrypoint
+        run: python -m py_compile python_rag/guide_app.py
