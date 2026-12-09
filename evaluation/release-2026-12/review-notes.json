@@ -1,0 +1,40 @@
+{
+  "reviewer": "Codex (agent interpretation of judge reasons)",
+  "reviewed_on": "2026-12-08",
+  "last_reviewed_on": "2026-12-09",
+  "capture_sha256_lf": "9a260673a6e82aa8f6d0945679a396c0b7ffdc6e7b666a30f34bd887f85195cd",
+  "changes_to_scores": false,
+  "changes_to_gold": false,
+  "not_independent_legal_validation": true,
+  "notes": [
+    {
+      "id": "H01", "metric": "answer_relevancy", "review": "agree_with_flag",
+      "explanation": "The additional admission timeline does not answer an apparent-error review/deadline question. This is a useful signal that source-backed extra material can still reduce relevance."
+    },
+    {
+      "id": "H03.1", "metric": "contextual_precision", "review": "agree_with_flag",
+      "explanation": "The harm-definition record is third. The two preceding liability records do not establish whether damage to the product itself counts as harm. Recall@3 is still one, illustrating why ranking is a separate metric."
+    },
+    {
+      "id": "H09", "metric": "answer_relevancy", "review": "agent_disagrees_with_some_of_the_reason",
+      "explanation": "The question explicitly contrasts fifty lakh paid with seventy lakh including compensation. Clarifying that the band concerns the amount paid rather than compensation is relevant to that contrast. The judge nevertheless labels the compensation clarification irrelevant and says the core question is unanswered. Preserve the original score; do not treat its reason as a verified legal conclusion."
+    },
+    {
+      "id": "H10.1", "metric": "faithfulness", "review": "review_implicit_wording_not_automatic_legal_error",
+      "explanation": "The summary's phrase 'This is not the compensation claimed' is an implicit explanation of the source's amount-paid-as-consideration test. Its terse antecedent can be ambiguous to statement extraction. A low faithfulness score should trigger source review, not automatically be labelled a fabricated legal rule. Preserve the original score and judge verdict."
+    },
+    {
+      "id": "H13.1", "metric": "faithfulness", "review": "borderline_logical_entailment_requires_review",
+      "explanation": "The judge treats 'only if the parties agree and give written consent' as borderline because the section says referral follows consent without literally stating it is the sole possible condition. Keep this as a necessity-versus-sufficiency interpretation question, not a proven legal error or an automatically corrected score."
+    },
+    {
+      "id": "H14", "metric": "answer_relevancy", "review": "metric_penalises_scope_messages",
+      "explanation": "The judge marks the partial-coverage warning and refusal sentence irrelevant, while marking the grievance-officer answer relevant. This explains the low score but does not establish that answering the supported part and declining the GST part was wrong. Report scope outcomes separately and preserve the raw score."
+    },
+    {
+      "id": "R07.1", "metric": "faithfulness", "reviewed_on": "2026-12-09",
+      "review": "agent_disagrees_with_unsupported_claim_verdict",
+      "explanation": "The captured retained and selected SaaS-billing source explicitly says recurring payments are collected 'as surreptitiously as possible' and lists silent recurring transactions. The judge's extracted truths separate ordinary recurring billing from the surreptitious qualifier; its verdict then incorrectly says the context does not imply surreptitiousness. Preserve the original zero score and full judge output. This is a documented judge disagreement, not a replacement score or independent legal validation."
+    }
+  ]
+}

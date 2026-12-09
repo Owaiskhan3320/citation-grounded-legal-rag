@@ -3,6 +3,17 @@
 This folder records current and historical evaluation runs. Results belong to
 the application version named in each report, not automatically to today's app.
 
+## Published December evaluation
+
+- [Prospective 25-case test](prospective-2026-12.md): 13 pass, 4 partial, 8 fail on the frozen application, with one preserved provider failure and a separately tested post-capture warning fix. New synthetic questions are not independent human/legal validation.
+- [DeepEval regression results](deepeval-2026-12.md): original and updated captures kept separate, with all denominators, mixed-request diagnostics, and incomplete supplementary scores disclosed.
+- [Security and operational checks](security-and-operations.md): reproducible mocked boundary tests and separately labelled historical local latency.
+- [Saved artifacts](../../evaluation/release-2026-12): frozen questions, captured answers, raw scores, protocols, and SHA-256 manifest. No keys or judge prompt caches are included.
+
+The current app's prospective test is separate from the reused 50-question
+regression and the historical public-scenario comparisons below. An automated
+judge score is not a percentage of legally correct answers.
+
 The active application is Python-only. JavaScript evaluators and their embedding
 export helpers were retired with the earlier web app; the complete pre-cleanup
 code is available at commit `125ac2a`. Frozen questions, locks, rankings and result

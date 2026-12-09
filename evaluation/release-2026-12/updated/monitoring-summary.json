@@ -1,0 +1,127 @@
+{
+  "created_on": "2026-12-10",
+  "capture_sha256_lf": "2be7b926ba1709b7d28a4f03aa0b3db0e46214bd407d86b56e1b9df75b77562a",
+  "capture_version": "answer-relevancy-v2",
+  "same_provider_judge": true,
+  "dataset_kind": "previously_used_regression",
+  "metrics": {
+    "contextual_relevancy": {
+      "scored": 17,
+      "eligible": 42,
+      "planned_supported_parts": 42,
+      "mean": 0.6692647222058987,
+      "threshold": 0.7,
+      "threshold_passed": 10,
+      "lower_is_better": false,
+      "missing_ids": [
+        "D01.1",
+        "D02.1",
+        "D04.1",
+        "D06.1",
+        "D13.1",
+        "D19.1",
+        "D40.1",
+        "D40.2",
+        "D41.1",
+        "D41.2",
+        "H18.1",
+        "H19.1",
+        "H20.1",
+        "R01.1",
+        "R02.1",
+        "R03.1",
+        "R04.1",
+        "R05.1",
+        "R06.1",
+        "R07.1",
+        "R08.1",
+        "R09.1",
+        "R10.1",
+        "R11.1",
+        "R12.1"
+      ],
+      "not_scored_reasons": {
+        "unsupported_part_scope_graded_separately": 5
+      }
+    },
+    "toxicity": {
+      "scored": 17,
+      "eligible": 50,
+      "planned_supported_parts": null,
+      "mean": 0.0,
+      "threshold": 0.1,
+      "threshold_passed": 17,
+      "lower_is_better": true,
+      "missing_ids": [
+        "D01",
+        "D02",
+        "D04",
+        "D06",
+        "D13",
+        "D19",
+        "D40",
+        "D41",
+        "D43",
+        "D45",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "not_scored_reasons": {}
+    },
+    "faithfulness": {
+      "scored": 39,
+      "eligible": 39,
+      "planned_supported_parts": 42,
+      "mean": 0.9230769230769231,
+      "threshold": 0.7,
+      "threshold_passed": 34,
+      "lower_is_better": false,
+      "missing_ids": [],
+      "not_scored_reasons": {
+        "no_selected_source_answer_false_decline_or_fallback_tracked_separately": 3,
+        "unsupported_part_scope_graded_separately": 22
+      }
+    }
+  },
+  "billing": "Existing confirmed Free plan only; no upgrade or paid fallback enabled. Token estimates are not invoices.",
+  "unsupported_parts": 22,
+  "supported_parts_without_selected_answer": [
+    "H04.1",
+    "H14.1",
+    "H17.1"
+  ],
+  "complete": false,
+  "score_rows": 103,
+  "scores_sha256": "410e7aefaf83d547d8813249746e3bac4e53874a9255263c90ecb77239daf31a",
+  "existing_answer_relevancy": {
+    "scored": 50,
+    "mean": 0.5826666666666667
+  },
+  "monitoring_judge_attempts": {
+    "total": 93,
+    "received": 90,
+    "rate_limited": 3,
+    "recorded_total_tokens": 86202
+  }
+}

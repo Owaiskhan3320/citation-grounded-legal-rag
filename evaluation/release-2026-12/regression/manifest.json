@@ -1,0 +1,62 @@
+{
+  "dataset": "consumer-law-golden-regression-50-v1",
+  "prepared_on": "2026-12-08",
+  "as_of": "2026-11-06",
+  "status": "frozen_agent_source_reviewed",
+  "split": "regression",
+  "case_count": 50,
+  "part_count": 64,
+  "case_slices": {
+    "answerable": 28,
+    "partly_answerable": 12,
+    "unsupported": 10
+  },
+  "part_slices": {
+    "answerable": 42,
+    "unsupported": 22
+  },
+  "source_repo_commit": "eb246025d767ab16127800463ec18d4d7dd4a8a7",
+  "source_base": "consumer-law-v1",
+  "source_files_sha256_lf": {
+    "data/consumer-law/v1/records.json": "38e7b56bd0d10cf9c6c6966a241d0ec16122ac2ad9754ba39e1f4801a9d8abbb",
+    "data/consumer-law/v1/snapshots/advertising-guidelines-2022.json": "339d3916c86a25be6cb75281fa5ed501538e641cb367a37207ca7c794e0ed5e5",
+    "data/consumer-law/v1/snapshots/commission-jurisdiction-rules-2021.json": "c3d7d7d91886ff064541de244964b775e576ad3b0e83539fa0b46c639ebb677a",
+    "data/consumer-law/v1/snapshots/consumer-protection-act-2019.json": "75fa5165f126bbe2b38a60b0b3b660020c5b0b0c39a09c21c6aa04b2bc501d30",
+    "data/consumer-law/v1/snapshots/dark-patterns-guidelines-2023.json": "d37cfd0286aab509d6f2de5e7b0b72ac0f336ac773e701c4c7f1490d4bd11a4c",
+    "data/consumer-law/v1/snapshots/ecommerce-rules-2020.json": "95855da08db40adc4cc64bf85b63029c04c0e7bd7a17b18ac839f41c2ed13243",
+    "data/consumer-law/v1/snapshots/nch-official-faq.json": "bb535127082104128d7623ff1c7effd197578641e64e4e1dd691cff5648b6f60",
+    "data/consumer-law/v1/snapshots/nch-official-guidance.json": "29ddc2bd933f2f989428b14a19c3a91a87942bc5a190e342c4a4c170590ca897",
+    "data/consumer-law/v1/sources.json": "bc4db08578618d51da60ad40e1d727c0f1113655bf1882cce9faadcb3338a99a",
+    "docs/evaluation/guide-holdout-rubric-v1.md": "704484814dc04066215d278ad4cb31e2636f90f939f4f210dd49f8cfe21d0971",
+    "docs/evaluation/live-guide-day1-questions.md": "9c0b40e4e731895e460cfd040388684d7530f7c5d3a2a36cd31b402e489fe113",
+    "evaluation/guide-holdout-v1.jsonl": "805462364569413361b542cbe6873b696fd81c9df3a064fded6fcaa4b9adfe82",
+    "evaluation/guide-holdout-v1.lock.json": "1bb0df719afe9b8f4c008d73a7460c03c5a6f2323abd8d072bdb5de026405076",
+    "evaluation/guide-holdout-v2.jsonl": "c167cc52d2c6fed8f5408079612d989f653acdfdf8c948b7752ee4a46b28322e",
+    "evaluation/guide-holdout-v2.lock.json": "05c26190e7cd84365a027b80b032b9df6c51e13d487cdef7daa72e9d6aec296c"
+  },
+  "annotations_sha256_lf": "f04e538b979e1cb17bcbe9889f6b628384f9dc0c163e5d74c4c7cfd1d8f32cc6",
+  "generated_files_sha256_lf": {
+    "golden.jsonl": "af31a305a463983bb245add9f21fa396c60b79d7555fe1441bee88f8e87cdbcc",
+    "review.csv": "a957c4a635c651a421feda3e746f2f4b109e598aa5c58a80e47c617b7b2926f8"
+  },
+  "scores": null,
+  "provider_calls": 0,
+  "limitations": [
+    "All 50 questions are previously used regression cases, not a fresh held-out set.",
+    "Same-agent drafting and source comparison; no independent human or legal review.",
+    "Historical corpus as of 2026-11-06; no certification of current law.",
+    "App, corpus and thresholds were not tuned using this run.",
+    "Numeric judge scores, if produced, are model judgments rather than legal accuracy."
+  ],
+  "frozen_on": "2026-12-08",
+  "review_type": "same-agent source comparison, not independent human or professional legal review",
+  "independent_human_review": false,
+  "professional_legal_review": false,
+  "reviewed_parts": 64,
+  "reference_corrections": [
+    "D40.2",
+    "H18.1"
+  ],
+  "parent_draft_sha256_lf": "927233ef69f35c3a275e047a7767d38270b4e3cb4306ccbe80ed1eb08b977377",
+  "review_decisions_sha256_lf": "e4e21cb68d5ddbe720f97aca2b25da3fc11686f3045832f209b00ca1cc2ccf95"
+}

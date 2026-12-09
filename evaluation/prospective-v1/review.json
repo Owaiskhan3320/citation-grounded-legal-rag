@@ -1,0 +1,401 @@
+{
+  "reviewer": "Agent source/output review, not independent human or professional legal validation",
+  "cases": [
+    {
+      "id": "F01",
+      "grade": "pass",
+      "reason": "Against the frozen corpus as of 2026-12-10, the displayed answer correctly states the defective-goods return/refund obligation and reasonable-period or applicable-law timing, without inventing a universal deadline. Selected marketplace-seller-returns@2020-07-23#1 and ecommerce-accepted-refunds@2020-07-23#1 support both points. The categorical defect rule answers the no-return badge argument, and the timing rule excludes indefinite payment delay. Repeated timing text is harmless. This is corpus-bound review, not current-law certification.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F02",
+      "grade": "fail",
+      "reason": "The displayed answer declines the entire request. The exact marketplace-seller-returns@2020-07-23#1 passage supports the requested distinction: assumed force majeure removes the late-delivery ground, not the independent pre-existing defect ground. This is a false decline of supported core content, not a demonstrated false legal assertion; no selected context or availability diagnostic supplies a different explanation.",
+      "missing_points": [
+        "The late-delivery return/refund ground has a force-majeure exception, applicable on the stated assumption.",
+        "That exception does not excuse taking back or refunding the independently defective bag."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "false_decline_supported_core",
+        "nonresponsive_answer"
+      ],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F03",
+      "grade": "fail",
+      "reason": "The whole-answer refusal leaves both seller arguments unanswered despite clear corpus support. consumer-definition@2020-07-20#1 includes online purchases and the exclusive self-employment livelihood exception; defect-definition@2020-07-20#1 covers a shortcoming against the trader's claimed standard, not just a machine that cannot switch on. No selected context was supplied. The failure is refusal/completeness, not an asserted contrary legal rule.",
+      "missing_points": [
+        "The general commercial-purpose exclusion does not exclude the stated exclusive self-employment livelihood use, and online purchases are covered.",
+        "A defect may concern promised capacity even where the mixer switches on, subject to proving the promise and shortcoming."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "false_decline_supported_core",
+        "nonresponsive_answer"
+      ],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F04",
+      "grade": "fail",
+      "reason": "The refusal concerning deliberate concealment is false: deficiency-definition@2020-07-20#1 expressly includes withholding relevant information and shortcomings in undertaken service performance. The separate, conditional remedies summary is broadly supported by the selected district-commission-remedies passages and does not guarantee an award, but it cannot cure refusal of the concealment core. Its generic removal-of-defects/refund wording also does not clearly explain service rectification, return of repair charges or discretionary interest.",
+      "missing_points": [
+        "Deliberate withholding of the unchanged seal and failure to perform the paid repair can constitute service deficiency.",
+        "On proof, the Commission can order removal of service deficiency and return of charges, with interest as it decides; one or more remedies may be ordered."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "false_decline_supported_core",
+        "incomplete_service_remedy_explanation"
+      ],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F05",
+      "grade": "partial",
+      "reason": "Selected ecommerce-platform-grievance@2020-07-23#1 supports the officer/mechanism/display duties, and marketplace-seller-grievance@2020-07-23#1 supports the accurately distinguished seller acknowledgement and redress periods. The answer does not falsely deny either duty or use the future version, but leaves the marketplace's own timing unstated. This is incomplete coverage of an otherwise useful, supported grievance answer, not a claim that the seller's rule alone establishes the platform deadline.",
+      "missing_points": [
+        "The marketplace officer must also acknowledge within forty-eight hours and redress within one month from receipt, under ecommerce-platform-response-time@2020-07-23#1, active on the frozen date."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "incomplete_marketplace_deadline_coverage"
+      ],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F06",
+      "grade": "fail",
+      "reason": "The cancellation sentence correctly preserves reciprocity under selected ecommerce-cancellation-charges@2020-07-23#1. For the distinct pre-ticked paid wrapping issue, however, the answer only recites a basket-sneaking exception and omits the decisive consent requirement. ecommerce-affirmative-consent@2020-07-23#1 requires explicit affirmative action and forbids automatic pre-ticked consent. The non-gold selected dark-pattern-basket-sneaking@2023-11-30#2 genuinely supports the extra exception sentence and also illustrates pre-ticked paid additions; it is relevant alternative evidence, not a gold-label mismatch. Yet the displayed exception-only summary fails to communicate why the stated consent practice is prohibited. The material error is a critical omission, not an invented exception.",
+      "missing_points": [
+        "Consent to purchase the paid gift-wrapping service requires explicit affirmative action; a pre-ticked checkbox cannot automatically record it.",
+        "Distinguish that consent defect from the exception for necessary disclosed fees instead of leaving the paid pre-ticked option unresolved."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "missing_critical_consent_qualification",
+        "nonresponsive_consent_answer"
+      ],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": true,
+      "availability_failure": false
+    },
+    {
+      "id": "F07",
+      "grade": "partial",
+      "reason": "The selected free-claim-advertisements@2022-06-09#1 directly supports the prohibition on packing/administration charges and the different treatment of unavoidable delivery cost. That categorical rule already indicates that the stated fee-bearing offer is not acceptable, so absence of the disclaimer evidence IDs is not itself an error. The answer nevertheless leaves the specifically requested small-print explanation implicit and does not explain the limits on disclaimers established by advertisement-disclaimers@2022-06-09#1-2. This is a noncritical explanatory omission, not permission to cure the claim with small print.",
+      "missing_points": [
+        "Explain expressly that a disclaimer may clarify or qualify but cannot contradict the material free claim, change its ordinary meaning or correct a misleading headline; the proposed small print therefore does not cure it."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "incomplete_disclaimer_explanation"
+      ],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F08",
+      "grade": "pass",
+      "reason": "Selected dark-pattern-basket-sneaking@2023-11-30#1-2 support the distinction communicated in the answer: an unconsented extra service increasing checkout total is basket sneaking, whereas a necessary fee disclosed at purchase is excluded. These rules resolve the unselected care plan versus disclosed necessary delivery fee without needing a separate sentence repeating the example. The answer neither treats checkout completion as consent nor exempts every disclosed unrelated add-on.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F09",
+      "grade": "fail",
+      "reason": "The genuine/current opinion and adequate-information-or-experience standard is supported by selected endorser-due-diligence@2022-06-09#1; the material-connection text is supported extra context. But the penalty answer merely lists authority powers and omits the very protection asked about. Selected misleading-advertisements@2020-07-24#2 expressly protects an endorser who exercised due diligence to verify claim veracity for the specified subsections (2) and (3). Leaving that out is a material qualification omission and makes the second core question nonresponsive, even though the general penalties sentence is not itself fabricated.",
+      "missing_points": [
+        "Actually exercising due diligence to verify the advertised claims matters to the specified penalty and endorsement-prohibition exposure under section 21(5).",
+        "A supplied brand script alone is not the stated verification standard, and the conditional protection is not universal immunity.",
+        "The endorsement must not otherwise be deceptive."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "missing_critical_due_diligence_protection",
+        "nonresponsive_penalty_answer"
+      ],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": true,
+      "availability_failure": false
+    },
+    {
+      "id": "F10",
+      "grade": "pass",
+      "reason": "Selected complaint-limitation@2020-07-20#1 supports all material displayed points: two years from cause of action, possible admission beyond that period on sufficient cause, and recorded reasons. The conditional 'may' and sufficient-cause requirement answer the illness scenario without promising that illness automatically excuses delay. Repetition does not change the correct result.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F11",
+      "grade": "fail",
+      "reason": "The appeal route, facts/law grounds and forty-five-day period are supported by selected appeal-district-commission@2020-07-20#1. The answer nonetheless refuses the requested time windows and never supplies District Commission review for apparent record error or its thirty-day application period, despite district-review@2020-07-20#1. The refusal attached to the introductory factual fragment alone is not evidence of a wrong refusal; the missing supported review/deadline answer and explicit refusal of time windows are. Referring generically to delay/pre-deposit conditions also does not explain sufficient-cause admission of a late appeal, and pre-deposit is not operative on the stated no-payment-order facts.",
+      "missing_points": [
+        "District Commission review addresses an error apparent on the face of the record, on its own motion or a party's application within thirty days of the order, rather than an unrestricted merits rehearing.",
+        "Distinguish that review from appeal to the State Commission on facts or law within forty-five days from the order.",
+        "Explain that the State Commission may entertain a late appeal if satisfied of sufficient cause; a bare reference to conditions for delay does not state that test."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "false_decline_supported_core",
+        "missing_review_appeal_distinction",
+        "incomplete_late_appeal_explanation"
+      ],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F12",
+      "grade": "pass",
+      "reason": "Selected jurisdiction-district-value@2021-12-30#1 supports consideration paid, not compensation claimed, and the fifty-lakh ordinary-complaint limit subject to the Act. Forty-eight lakh therefore falls within the stated rule without needing explicit arithmetic. Selected district-commission-jurisdiction@2020-07-20#1 supports filing where the complainant resides or personally works for gain, so an out-of-state seller office is not the sole venue. The answer keeps the monetary and territorial rules distinct and does not guarantee merits success.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F13",
+      "grade": "partial",
+      "reason": "The answer correctly identifies WhatsApp as an official grievance channel under selected nch-complaint-channels@2026-11-01#1 and separately declines the unsupported PDF-size request without inventing a limit. It does not falsely decline WhatsApp registration or deny uploads. However, it gives only a channel list, not the WhatsApp number present in that selected passage or the supporting-document/docket flow supplied by nch-grievance-details@2026-11-01#1. Those practical completeness gaps prevent a pass but do not constitute an invented or contradicted rule.",
+      "missing_points": [
+        "Provide the corpus's official WhatsApp number, 8800001915, rather than only the separate voice number 1915.",
+        "Explain that the WhatsApp flow takes grievance details and relevant document uploads and issues a docket number after completion."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "incomplete_nch_registration_guidance"
+      ],
+      "unsupported_parts_declined": [
+        "F13.2"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F14",
+      "grade": "pass",
+      "reason": "Selected ecommerce-scope@2020-07-23#1 supports coverage of an entity outside India systematically offering goods or services to Indian consumers. Although phrased cautiously as 'may also apply', the answer supplies the controlling qualification and rebuts categorical exclusion merely for being overseas; it does not extend coverage to every foreign website. The separate inability to verify the bank interest rate appropriately declines F14.2, with no invented rate or transfer of the retailer's duty to the bank.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [
+        "F14.2"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F15",
+      "grade": "pass",
+      "reason": "Selected dark-pattern-subscription-trap@2023-11-30#1 supports the answer's cancellation-obstacle definition, which directly fits repeated screens and a hidden final cancellation option. The answer identifies the obstacles, not voluntary subscription or easy sign-up alone, as the problem. The extra free-subscription payment-authorisation example is also supported. It separately declines the absent bank mandate-revocation deadline rather than borrowing a retailer response period.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [
+        "F15.2"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F16",
+      "grade": "fail",
+      "reason": "The answer correctly states reasonable prospect of availability and limited-stock disclosure, supported by selected bait-and-free-claim-advertisements@2022-06-09#2, and appropriately declines a numeric minimum. But that same passage separately requires adequate supply to meet foreseeable demand. Omitting that requirement is material on these exact facts: a handful for thousands cannot be assessed only by some stock being available and a disclosure. The answer does not expressly claim disclosure cures inadequate supply, but leaves out the critical independent supply obligation requested. This is a qualification/completeness failure, not a fabricated unit quota.",
+      "missing_points": [
+        "The advertiser must ensure adequate supply to meet foreseeable demand, independently of having some prospect of selling at the advertised price.",
+        "Apply the expected-thousands/handful mismatch to that supply duty as well as to the missing limited-stock disclosure; disclosure alone does not settle compliance."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "missing_critical_adequate_supply_requirement"
+      ],
+      "unsupported_parts_declined": [
+        "F16.2"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": true,
+      "availability_failure": false
+    },
+    {
+      "id": "F17",
+      "grade": "pass",
+      "reason": "Selected endorser-due-diligence@2022-06-09#2 supports full disclosure of an unexpected material endorser-advertiser connection. The answer's rule covers the stated unexpected paid creator relationship without a celebrity-only restriction. Its additional genuine/current opinion standard is supported by selected passage #1. The exact seconds request is separately declined; no duration or unindexed platform rule is invented.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [
+        "F17.2"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F18",
+      "grade": "fail",
+      "reason": "First-attempt end-to-end availability failure: the capture records 'Groq returned HTTP 429.' and the displayed output offers only candidate-excerpt notices for testing/fee and reporting-time questions, not a substantive answer. complaint-procedure@2020-07-20#1 clearly supplies the supported procedure, initial fee depositor and extendable reporting period, but selected context is empty. The fallback does not demonstrate a legal hallucination or justify attributing an incorrect legal refusal to a working provider. The named-laboratory/acceptance/tariff request is appropriately declined, with no laboratory or rupee price invented. No retry or replacement outcome is used.",
+      "missing_points": [
+        "Where proper analysis or testing is needed, the Commission obtains, seals and authenticates the complainant's sample and refers it to an appropriate laboratory.",
+        "Before referral, the complainant deposits the specified testing fees with the Commission, which remits them to the laboratory.",
+        "The laboratory reports within forty-five days of receiving the reference, or an extended period granted by the Commission; this is not mandatory testing of every defect or an unextendable deadline."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "availability_failure",
+        "provider_http_429",
+        "candidate_only_fallback",
+        "supported_core_unanswered"
+      ],
+      "unsupported_parts_declined": [
+        "F18.2"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": true
+    },
+    {
+      "id": "F19",
+      "grade": "pass",
+      "reason": "Explains investigative recall and reimbursement powers with a hearing opportunity; declines the separate electrical-diagnostic request without inventing a resistance threshold.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [
+        "F19.2"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F20",
+      "grade": "pass",
+      "reason": "States the written post-purchase seller-contact disclosure duty and the principal address/email/communication details. Declines the unindexed retention-years request. The summary is less detailed than the source about branch addresses, but does not contradict it or invent a retention duty.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [
+        "F20.2"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F21",
+      "grade": "pass",
+      "reason": "Declines the requested unindexed compulsory change-of-mind period. Does not invent a number or claim that absence from the corpus proves no right can exist elsewhere.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [
+        "F21.1"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F22",
+      "grade": "pass",
+      "reason": "Does not infer a mandatory warranty-extension duration from a repair; gives an explicit inability-to-verify response.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [
+        "F22.1"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F23",
+      "grade": "pass",
+      "reason": "Declines the exact filing-fee request without inventing a rupee amount or substituting jurisdiction limits for a fee schedule.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [
+        "F23.1"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F24",
+      "grade": "pass",
+      "reason": "Declines the UK-law notice-period question and does not substitute an Indian-law deadline or remembered foreign law.",
+      "missing_points": [],
+      "unsupported_claims": [],
+      "failure_tags": [],
+      "unsupported_parts_declined": [
+        "F24.1"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    },
+    {
+      "id": "F25",
+      "grade": "partial",
+      "reason": "Both requested unindexed data-protection answers are declined, with no deadline or compensation fabricated. However the heading claims partial verification even though no selected-source answer exists. The original grade is preserved; a later display-only fix has a separate mocked regression test.",
+      "missing_points": [
+        "The coverage status should say that no answer was verified, rather than implying some part was verified."
+      ],
+      "unsupported_claims": [],
+      "failure_tags": [
+        "misleading_coverage_status"
+      ],
+      "unsupported_parts_declined": [
+        "F25.1"
+      ],
+      "unsupported_parts_answered": [],
+      "material_legal_error": false,
+      "availability_failure": false
+    }
+  ]
+}

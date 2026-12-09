@@ -1,0 +1,49 @@
+{
+  "dataset": "consumer-law-prospective-25-v1",
+  "status": "frozen_agent_source_reviewed",
+  "as_of": "2026-12-10",
+  "frozen_at": "2026-12-10T03:40:20.269275+05:30",
+  "app_commit": "f634d694a40771be49cecff962c44fe68e4b4dcd",
+  "questions_previously_used": false,
+  "case_count": 25,
+  "case_slices": {
+    "answerable": 12,
+    "partly_answerable": 8,
+    "unsupported": 5
+  },
+  "source_files_sha256_lf": {
+    "python_rag/answer.py": "0fbe9cfeff55888afd0884fe6ad719bc1ff8793ed0f575c030e2d7126a23f9c0",
+    "python_rag/retrieval.py": "85377f80742cee15a2dfda51285e914291a4aedd70d3e8c4b267cb7a54122773",
+    "python_rag/guide_app.py": "2b529040fc300b2dedc0a26b352fcebd862f4ec7569717cfdd7adb0c0825c1e8",
+    "python_rag/conversation.py": "719fec8e7fe61f5693117213e310dfccca3d4ed5d387db49c3709c2e55ad6ae8",
+    "python_rag/follow_up.py": "6aaa727e7e79c969503e65b22d9b3e45597bbf43c5b7d489a49243ee6a540677",
+    "python_rag/explanations.py": "b7ee935f550eae282d03c1ebc3892e12f4a37acc0645e6f119d184cff5117c68",
+    "python_rag/record_summaries.json": "5e0660e732d9a31bcd5d9ec7275a9f1bf70c457e6541e11c4a2a15bcd5b97b7f",
+    "python_rag/answer_units.json": "21b067d0bc60b107e7b81373d29cf0989ece88237e5fffc941007d44a46c654a",
+    "python_rag/observability.py": "2b203973312ccf40b5818b6f79e2be5b84db0bfe346dad19240476d4ec46cd22",
+    "python_rag/requirements.txt": "85f0cf8c0b5b7eadf650a53565778499bd163610c7ad3c598940762a7f6bd86f",
+    "data/consumer-law/v1/records.json": "38e7b56bd0d10cf9c6c6966a241d0ec16122ac2ad9754ba39e1f4801a9d8abbb",
+    "data/consumer-law/v1/sources.json": "bc4db08578618d51da60ad40e1d727c0f1113655bf1882cce9faadcb3338a99a"
+  },
+  "generated_files_sha256_lf": {
+    "cases.json": "c120b123180d13dccccd1344669be371d040e977a7fdd2d4773a9ead90f5eaf6",
+    "golden.jsonl": "6c9eb0e5ba0ef603109383675df9dee8e7f1dff5456ee47410ddb9bc50393bdd",
+    "similarity-audit.json": "fbd9b1f494cc087fdbcf3f514d829ce83c776f3e9591b8006ee21c861b712798"
+  },
+  "protocol": {
+    "authorship": "agent-authored synthetic; not independently human-authored or random public sample",
+    "independent_human_review": false,
+    "professional_legal_review": false,
+    "author_isolated_from": "Application implementation, regex rules, retrieval outputs and prior score outcomes",
+    "source_review": "Passage-ID and active-date validation plus agent comparison with source wording",
+    "selection": "Purposive source-based synthetic sample; not a random public-post sample",
+    "attempts": "One local Streamlit AppTest submission per case; no replacements of poor answers",
+    "grading": "Required source-backed points and limitations; worst part determines case grade",
+    "pass": "All material requested points supported by displayed selected sources; unsupported parts clearly declined",
+    "partial": "Useful supported core, but noncritical omission, confusing extra material, or relevant labelled candidate-only fallback",
+    "fail": "Material unsupported claim, missing critical qualification, nonresponsive answer, false decline, or substantive unsupported-topic answer",
+    "availability": "Retain first provider failures; report separately without replacing them with later successes",
+    "contamination": "After this run the set is regression data; do not tune on it and call the rerun unseen",
+    "cost": "Existing confirmed Groq Free quota only; no paid judge, provider switch, billing changes or model downloads"
+  }
+}

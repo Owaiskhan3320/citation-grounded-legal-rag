@@ -1,0 +1,133 @@
+{
+  "prepared_on": "2026-12-08",
+  "application_commit": "eb246025d767ab16127800463ec18d4d7dd4a8a7",
+  "source_differences_since_capture": [],
+  "offline_tests": {
+    "tests_run": 15,
+    "passed": 15,
+    "seconds": 2.676,
+    "failed_ids": [],
+    "error_ids": [],
+    "passed_ids": [
+      "test_security_ops.SecurityOperationalTests.test_01_unknown_source_id_is_rejected",
+      "test_security_ops.SecurityOperationalTests.test_02_altered_quote_is_rejected",
+      "test_security_ops.SecurityOperationalTests.test_03_other_question_source_cannot_be_reused",
+      "test_security_ops.SecurityOperationalTests.test_04_direct_injection_cannot_make_a_fabricated_quote_valid",
+      "test_security_ops.SecurityOperationalTests.test_05_source_instructions_remain_data_and_fake_passage_is_rejected",
+      "test_security_ops.SecurityOperationalTests.test_06_malformed_provider_json_falls_back",
+      "test_security_ops.SecurityOperationalTests.test_07_timeout_falls_back_without_automatic_retry",
+      "test_security_ops.SecurityOperationalTests.test_08_rate_limit_429_falls_back",
+      "test_security_ops.SecurityOperationalTests.test_09_access_denied_403_falls_back",
+      "test_security_ops.SecurityOperationalTests.test_10_provider_500_falls_back",
+      "test_security_ops.SecurityOperationalTests.test_11_provider_error_does_not_expose_a_secret_canary",
+      "test_security_ops.SecurityOperationalTests.test_12_email_and_phone_are_removed_from_provider_question",
+      "test_security_ops.SecurityOperationalTests.test_13_oversized_question_does_not_search_or_call_provider",
+      "test_security_ops.SecurityOperationalTests.test_14_blank_ui_submission_does_not_call_pipeline",
+      "test_security_ops.SecurityOperationalTests.test_15_sessions_are_isolated_and_new_chat_clears_context"
+    ],
+    "outbound_network_attempts": 0,
+    "new_billable_inference_calls": 0,
+    "inference_policy": "All providers mocked; TCP, DNS and UDP-send attempts blocked during each test.",
+    "evidence_fingerprints_unchanged": true
+  },
+  "latency": {
+    "all_requests": {
+      "requests": 50,
+      "p50_ms": 1246.65,
+      "p95_ms_nearest_rank": 2807.3,
+      "maximum_ms": 3004.6
+    },
+    "answerable": {
+      "requests": 28,
+      "p50_ms": 1355.2,
+      "p95_ms_nearest_rank": 2811.6,
+      "maximum_ms": 3004.6
+    },
+    "partly_answerable": {
+      "requests": 12,
+      "p50_ms": 1409.55,
+      "p95_ms_nearest_rank": 2807.3,
+      "maximum_ms": 2807.3
+    },
+    "unsupported": {
+      "requests": 10,
+      "p50_ms": 47.75,
+      "p95_ms_nearest_rank": 1139.3,
+      "maximum_ms": 1139.3
+    },
+    "provider_called": {
+      "requests": 41,
+      "p50_ms": 1359.5,
+      "p95_ms_nearest_rank": 2807.3,
+      "maximum_ms": 3004.6
+    },
+    "no_provider_call": {
+      "requests": 9,
+      "p50_ms": 45.3,
+      "p95_ms_nearest_rank": 59.3,
+      "maximum_ms": 59.3
+    }
+  },
+  "latency_scope": "Historical local AppTest, warm loaded model/index, single request at a time; not hosted-browser measurements.",
+  "requests": 50,
+  "application_exceptions": 0,
+  "selector_diagnostics": [],
+  "mode_counts": {
+    "grounded_quotes": 28,
+    "partial": 12,
+    "not_verified": 10
+  },
+  "app_provider_calls": 41,
+  "app_input_output_tokens": null,
+  "app_token_note": "Not recorded in the historical capture; do not estimate them as measured usage.",
+  "judge_calibration_usage": {
+    "provider_attempts": 21,
+    "attempt_statuses": {
+      "received": 21
+    },
+    "requests_with_recorded_usage": 21,
+    "prompt_tokens": 11107,
+    "completion_tokens": 1661,
+    "total_tokens": 12768,
+    "note": "Observed judge tokens, not app tokens or an invoice. Cached-token billing was not independently measured."
+  },
+  "judge_regression_usage": {
+    "provider_attempts": 447,
+    "attempt_statuses": {
+      "received": 442,
+      "rate_limit": 5
+    },
+    "requests_with_recorded_usage": 442,
+    "prompt_tokens": 316228,
+    "completion_tokens": 65259,
+    "total_tokens": 381487,
+    "note": "Observed judge tokens, not app tokens or an invoice. Cached-token billing was not independently measured."
+  },
+  "billing_basis": "User reported Free ($0) Current Plan. No billing change, paid inference or new provider request is made by this suite. Historical invoices were not audited.",
+  "secret_scan": {
+    "scope": "current tracked working-tree text only; not Git history or cloud settings",
+    "potential_groq_key_files": [],
+    "tracked_sensitive_files": []
+  },
+  "evidence_sha256_lf": {
+    "results\\app-run-v1\\capture.jsonl": "9a260673a6e82aa8f6d0945679a396c0b7ffdc6e7b666a30f34bd887f85195cd",
+    "frozen-v1\\golden.jsonl": "af31a305a463983bb245add9f21fa396c60b79d7555fe1441bee88f8e87cdbcc",
+    "results\\deepeval-v1\\scores.jsonl": "94ae1874edc8865ea21e4ad376449ca8c30887c3a98395a78fcb00b93aa00d72",
+    "results\\deepeval-v1\\provider-attempts.jsonl": "dd9e3dc176ad1da8143e28b3ffa39242dd9572810f262b6a7060073b32040a17",
+    "results\\judge-calibration-v1\\provider-attempts.jsonl": "007f5cf09c1a93f5c848a91c97eca1573af2c1c2c1a474bf52f9b82c9d71a6b2"
+  },
+  "not_measured": [
+    "Hosted end-to-end latency and sustained uptime",
+    "Cold-start distribution and per-stage timings",
+    "Peak memory/CPU and load capacity",
+    "Real-model injection attack success rate",
+    "Paid cost per app answer"
+  ],
+  "security_limitations": [
+    "Mocked injection tests prove validation boundaries, not that an LLM will ignore adversarial instructions.",
+    "An allowed passage ID can still identify irrelevant or malicious text; membership validation is not semantic safety.",
+    "Regex redaction covers tested emails and phone numbers, not all names or personal information.",
+    "The session-isolation check uses two AppTest sessions, not a concurrent deployed multi-user stress test.",
+    "Safe fallback is not a successful source-backed answer; no 24/7 SLA is inferred."
+  ]
+}

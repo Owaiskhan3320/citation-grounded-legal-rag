@@ -155,6 +155,16 @@ class GuideTests(unittest.TestCase):
         self.assertEqual([h.value for h in self.app.subheader], ["Candidate sources"])
         self.assertTrue(any("outside the scope" in c.value for c in self.app.chat_message[1].caption))
         self.assertFalse(any("Groq" in c.value for c in self.app.chat_message[1].caption))
+        self.assertFalse(self.app.chat_message[1].warning)
+        self.assertIn("I couldn't verify an answer right now", self.app.chat_message[1].info[0].value)
+
+    def test_unvalidated_mixed_request_does_not_claim_partial_verification(self):
+        self.provider.return_value = {}
+        self.ask("Where can I search for a Commission order, and how do I contact RBI?")
+        reply = self.app.chat_message[-1]
+        self.assertFalse(reply.warning)
+        self.assertIn("I couldn't verify an answer right now", reply.info[0].value)
+        self.assertEqual([h.value for h in reply.subheader], ["Candidate sources"])
 
     def test_unsupported_request_has_no_sources_or_provider_call(self):
         self.ask("How do I contact RBI?")

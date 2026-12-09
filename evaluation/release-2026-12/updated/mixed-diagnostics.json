@@ -1,0 +1,37 @@
+{
+  "capture_sha256_lf": "2be7b926ba1709b7d28a4f03aa0b3db0e46214bd407d86b56e1b9df75b77562a",
+  "all_mixed": {
+    "count": 12,
+    "mean": 0.3402777777777778
+  },
+  "provider_diagnostic_cases": {
+    "ids": [
+      "H14",
+      "H17"
+    ],
+    "count": 2,
+    "mean": 0.0
+  },
+  "without_provider_diagnostic": {
+    "ids": [
+      "H13",
+      "H15",
+      "H16",
+      "H18",
+      "H19",
+      "H20",
+      "R09",
+      "R10",
+      "R11",
+      "R12"
+    ],
+    "count": 10,
+    "mean": 0.4083333333333333
+  },
+  "limits": [
+    "The all-mixed mean remains the headline; no failed case is removed from it.",
+    "The conditional mean still includes refusal and warning text; it is not a substantive-only score.",
+    "A whole-question metric cannot isolate the causal penalty of refusal sentences without a separately defined evaluation.",
+    "The diagnostic subgroup was formed after observing the run and is exploratory."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "dataset_sha256_lf": "af31a305a463983bb245add9f21fa396c60b79d7555fe1441bee88f8e87cdbcc",
+  "as_of": "2026-11-06",
+  "app_commit": "eb246025d767ab16127800463ec18d4d7dd4a8a7",
+  "capture_kind": "local Streamlit AppTest, real existing FAISS index, MiniLM and Groq",
+  "not_hosted_browser_test": true,
+  "questions_previously_used": true,
+  "pacing_seconds": 8.5,
+  "case_retry_policy": "one attempt; resume skips completed IDs",
+  "index_handling": "validate existing index metadata; reuse it without writing to the application repo",
+  "source_files_sha256_lf": {
+    "python_rag/answer.py": "0084b15d3e9349c20f9e7be2f6da20f8b0ecf61f0a58f9391474ed61acdb0fe9",
+    "python_rag/retrieval.py": "85377f80742cee15a2dfda51285e914291a4aedd70d3e8c4b267cb7a54122773",
+    "python_rag/guide_app.py": "768007480134f7ecf893261b9feca4a686f8be843008ff4ae70d7def7db22e8c",
+    "python_rag/conversation.py": "719fec8e7fe61f5693117213e310dfccca3d4ed5d387db49c3709c2e55ad6ae8",
+    "python_rag/follow_up.py": "6aaa727e7e79c969503e65b22d9b3e45597bbf43c5b7d489a49243ee6a540677",
+    "python_rag/record_summaries.json": "5e0660e732d9a31bcd5d9ec7275a9f1bf70c457e6541e11c4a2a15bcd5b97b7f"
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "selector_model": "openai/gpt-oss-20b",
+  "top_k": 3,
+  "threshold": 0.3656768202781677,
+  "versions": {
+    "streamlit": "1.55.0",
+    "groq": "0.37.1",
+    "faiss-cpu": "1.13.2",
+    "sentence-transformers": "5.2.2",
+    "torch": "2.10.0"
+  }
+}
