@@ -136,7 +136,10 @@ def show_result(result, manifest, records, *, follow_up=False):
         st.warning(LIMIT_MESSAGES.get(reason, UNVERIFIED))
         return
     elif mode == "partial":
-        st.warning("I could verify only part of this request.")
+        if result["quotes"]:
+            st.warning("I could verify only part of this request.")
+        else:
+            st.info("I couldn't verify an answer right now. You can review the candidate sources below.")
     elif mode == "excerpts":
         st.info("I couldn't verify an answer right now. You can review the candidate sources below.")
 
