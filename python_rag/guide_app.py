@@ -16,6 +16,7 @@ if repo_root not in sys.path:
 from python_rag.answer import CASE_OUTCOME, OUTSIDE, answer, groq_select, redact
 from python_rag.conversation import CLARIFY, MAX_TURNS, VAGUE, context_after_answer, needs_context, quick_reply
 from python_rag.follow_up import focused_summary
+from python_rag.observability import record, record_result, request_trace, span
 from python_rag.retrieval import CORPUS, REFERENCE, active, build_index, corpus_snapshot, current_date, load_model
 
 LOGGER = logging.getLogger(__name__)
@@ -145,8 +146,11 @@ def show_result(result, manifest, records, *, follow_up=False):
             st.text(part["question"])
         if part["quotes"]:
             labels = dict.fromkeys(quote["source"] for quote in part["quotes"])
-            question = part["question"] if follow_up else None
-            show_summaries(labels, sources, records, part["quotes"], question)
+            if part.get("explanations") and not any(sources[label]["record_id"] == "consumer-rights" for label in labels):
+                for explanation in part["explanations"]:
+                    st.write(explanation["text"])
+            else:
+                show_summaries(labels, sources, records, part["quotes"], part["question"])
             selected.update(labels)
         else:
             if part["limit"]:
@@ -202,7 +206,17 @@ def respond(question, turns, as_of):
         except StreamlitSecretNotFoundError:
             key = ""
         selector = partial(groq_select, api_key=key) if key else None
-        result = answer(question, *load_pipeline(), as_of, select=selector, context=context)
+        try:
+            trace_settings = {name: st.secrets.get(name, "") for name in (
+                "CONSUMER_LAW_TRACE_ENABLED", "LANGSMITH_API_KEY", "CONSUMER_LAW_ENVIRONMENT")}
+        except StreamlitSecretNotFoundError:
+            trace_settings = None
+        with request_trace(trace_settings, question_chars=len(question)):
+            record(source_as_of=as_of)
+            with span("pipeline-load"):
+                pipeline = load_pipeline()
+            result = answer(question, *pipeline, as_of, select=selector, context=context)
+            record_result(result)
     if result.get("diagnostic"):
         LOGGER.warning("Source selection unavailable: %s", result["diagnostic"])
     return {"question": display_question, "result": result, "as_of": as_of,
