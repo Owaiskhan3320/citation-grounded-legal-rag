@@ -1,4 +1,4 @@
-# Prospective consumer-law test
+# New synthetic consumer-law questions
 
 25 new agent-authored synthetic scenarios were frozen before any application submission on 10 December 2026.
 The author used indexed source wording without reading application routing rules or previous performance outcomes.
